@@ -1,4 +1,4 @@
-# Internship Daily Report
+<img width="1300" height="665" alt="Screenshot_10" src="https://github.com/user-attachments/assets/103e8967-808a-48c1-be15-5bbd9d55d72a" /># Internship Daily Report
 
 ## Day 2 – AWS EC2 Spot Instances and Linux Commands
 **Student ID:** STU-00043
@@ -26,39 +26,39 @@ The following screenshots provide evidence of the AWS EC2 setup and connection a
 
 #### Screenshot 2 – Instance Type, Key Pair and Network Settings
 
-<img width="600" alt="Screenshot 2" src="https://github.com/user-attachments/assets/d8258616-3965-41d2-9a07-d9128c7bcc6f" />
+<img width="600" alt="Screenshot 2" src="https://github.com/user-attachments/assets/636db225-1ca8-4849-ae1e-834113e8dfc6" />
 
 #### Screenshot 3 – Storage Configuration and Advanced Details
 
-<img width="600" alt="Screenshot 3" src="https://github.com/user-attachments/assets/6d286dc9-a78c-4941-bdf7-7394d1c7f975" />
+<img width="600"  alt="Screenshot_03" src="https://github.com/user-attachments/assets/4d5ae0e2-9bcf-4a0a-8ada-cb4743609dc8" />
 
 #### Screenshot 4 – Selecting Spot Instance as the Purchasing Option
 
-<img width="600" alt="Screenshot 4" src="https://github.com/user-attachments/assets/8c6ae319-8219-4e17-af33-605920e9665e" />
+<img width="600"  alt="Screenshot_04" src="https://github.com/user-attachments/assets/fd73557c-1064-46b6-b043-584dd925da1a" />
 
 #### Screenshot 5 – EC2 Instance Configuration
 
-<img width="600" alt="Screenshot 5" src="https://github.com/user-attachments/assets/690934c9-fd3f-4fae-a646-e3214801fd9f" />
+<img width="600"  alt="Screenshot_05" src="https://github.com/user-attachments/assets/1ebd61d1-7f69-4307-98e5-a61aa620d77c" />
 
 #### Screenshot 6 – Successful Instance Launch Confirmation
 
-<img width="600" alt="Screenshot 6" src="https://github.com/user-attachments/assets/aae2278e-e063-4790-816e-311b58e1efec" />
+<img width="600" alt="Screenshot_06" src="https://github.com/user-attachments/assets/4faa2f5c-9b03-43d4-bd11-0e97a0b488f8" />
 
 #### Screenshot 7 – EC2 Console Navigation
 
-<img width="600" alt="Screenshot 7" src="https://github.com/user-attachments/assets/477f86df-2376-4308-ae6b-fa62687d16" />
+<img width="600"  alt="Screenshot_07" src="https://github.com/user-attachments/assets/4d2c7378-b751-48f7-848d-54dccad356d7" />
 
 #### Screenshot 8 – Spot Requests Page in the EC2 Console
 
-<img width="600" alt="Screenshot 8" src="https://github.com/user-attachments/assets/dca9a937-5d93-435e-91ea-3742911a0c71" />
+<img width="600" alt="Screenshot_08" src="https://github.com/user-attachments/assets/e77dcc9f-9edf-4b4f-ab24-2a1761626adf" />
 
 #### Screenshot 9 – Connect to Linux Instance Page and SSH Connection Details
 
-<img width="600" alt="Screenshot 9" src="https://github.com/user-attachments/assets/3475d21c-0c0f-4c76-b3f0-93c96a8ef845" />
+<img width="600" alt="Screenshot_09" src="https://github.com/user-attachments/assets/3aba0602-b9c9-432a-ae32-a8fc20b3aa03" />
 
 #### Screenshot 10 – Additional AWS Console View
 
-<img width="600" alt="Screenshot 10" src="https://github.com/user-attachments/assets/df6240fa-0856-476a-99bf-516061c8b78f" />
+<img width="600" alt="Screenshot_10" src="https://github.com/user-attachments/assets/833cad82-1fd7-44d7-a230-239a9baee7fd" />
 
 **Connection Note:** Copy the public DNS and open it in Git Bash to get connected to the Linux instance using SSH.
 
@@ -98,3 +98,5 @@ The following screenshots provide evidence of the AWS EC2 setup and connection a
 ### 6. Outcome
 
 By the end of Day 2, I gained a basic understanding of AWS EC2 Spot Instances and learned how to connect to a Linux cloud instance using SSH through Git Bash. I also explored essential Linux commands for navigating directories, managing files, and checking system information.
+
+
