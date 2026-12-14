@@ -1,12 +1,13 @@
-# INTERNSHIP DAILY REPORT
+# Internship Daily Report
 
-## DAY 2 – AWS EC2 SPOT INSTANCES AND LINUX COMMANDS (STU-00043)
+## Day 2 – AWS EC2 Spot Instances and Linux Commands
+**Student ID:** STU-00043
 
-## 1. Objective
+### 1. Objective
 
 To explore AWS EC2 Spot Instances, launch and connect to a Linux cloud instance using SSH through Git Bash, and practise basic Linux commands for working with the file system.
 
-## 2. Topics Covered
+### 2. Topics Covered
 
 - Amazon EC2 and Spot Instances
 - Launching a Linux instance on AWS
@@ -15,54 +16,56 @@ To explore AWS EC2 Spot Instances, launch and connect to a Linux cloud instance 
 - Linux file system and directory navigation
 - Basic Linux commands and manual pages
 
-## 3. Practical Screenshots
+### 3. Practical Screenshots
 
-The following screenshots are included as evidence of the AWS EC2 setup and connection activities performed during Day 2.
+The following screenshots provide evidence of the AWS EC2 setup and connection activities performed during Day 2.
 
-### Screenshot 1 – AWS EC2 Instance Configuration and Name/Tag Section
+#### Screenshot 1 – AWS EC2 Instance Configuration and Name/Tag Section
 
-<img width="600" alt="Screenshot 1" src="PASTE_IMAGE_URL_1_HERE" />
+<img width="600" alt="Screenshot 1" src="https://github.com/user-attachments/assets/a18973d8-ed1f-421f-b521-639c373c40a9" />
 
-### Screenshot 2 – Instance Type, Key Pair and Network Settings
+#### Screenshot 2 – Instance Type, Key Pair and Network Settings
 
-<img width="600" alt="Screenshot 2" src="PASTE_IMAGE_URL_2_HERE" />
+<img width="600" alt="Screenshot 2" src="https://github.com/user-attachments/assets/d8258616-3965-41d2-9a07-d9128c7bcc6f" />
 
-### Screenshot 3 – Storage Configuration and Advanced Details
+#### Screenshot 3 – Storage Configuration and Advanced Details
 
-<img width="600" alt="Screenshot 3" src="PASTE_IMAGE_URL_3_HERE" />
+<img width="600" alt="Screenshot 3" src="https://github.com/user-attachments/assets/6d286dc9-a78c-4941-bdf7-7394d1c7f975" />
 
-### Screenshot 4 – Selecting Spot Instance as the Purchasing Option
+#### Screenshot 4 – Selecting Spot Instance as the Purchasing Option
 
-<img width="600" alt="Screenshot 4" src="PASTE_IMAGE_URL_4_HERE" />
+<img width="600" alt="Screenshot 4" src="https://github.com/user-attachments/assets/8c6ae319-8219-4e17-af33-605920e9665e" />
 
-### Screenshot 6 – Successful Instance Launch Confirmation
+#### Screenshot 5 – EC2 Instance Configuration
 
-<img width="600" alt="Screenshot 6" src="PASTE_IMAGE_URL_6_HERE" />
+<img width="600" alt="Screenshot 5" src="https://github.com/user-attachments/assets/690934c9-fd3f-4fae-a646-e3214801fd9f" />
 
-### Screenshot 7 – EC2 Console Navigation, Including the Spot Requests Section
+#### Screenshot 6 – Successful Instance Launch Confirmation
 
-<img width="600" alt="Screenshot 7" src="PASTE_IMAGE_URL_7_HERE" />
+<img width="600" alt="Screenshot 6" src="https://github.com/user-attachments/assets/aae2278e-e063-4790-816e-311b58e1efec" />
 
-### Screenshot 8 – Spot Requests Page in the EC2 Console
+#### Screenshot 7 – EC2 Console Navigation
 
-<img width="600" alt="Screenshot 8" src="PASTE_IMAGE_URL_8_HERE" />
+<img width="600" alt="Screenshot 7" src="https://github.com/user-attachments/assets/477f86df-2376-4308-ae6b-fa62687d16" />
 
-### Screenshot 9 – Connect to Linux Instance Page and SSH Connection Details
+#### Screenshot 8 – Spot Requests Page in the EC2 Console
 
-<img width="600" alt="Screenshot 9" src="PASTE_IMAGE_URL_9_HERE" />
+<img width="600" alt="Screenshot 8" src="https://github.com/user-attachments/assets/dca9a937-5d93-435e-91ea-3742911a0c71" />
 
-### Screenshot 10 – Additional AWS Console View
+#### Screenshot 9 – Connect to Linux Instance Page and SSH Connection Details
 
-<img width="600" alt="Screenshot 10" src="PASTE_IMAGE_URL_10_HERE" />
+<img width="600" alt="Screenshot 9" src="https://github.com/user-attachments/assets/3475d21c-0c0f-4c76-b3f0-93c96a8ef845" />
 
-Copy the public DNS and open it in Git Bash to get connected.
+#### Screenshot 10 – Additional AWS Console View
 
-## 4. Linux Basic Commands
+<img width="600" alt="Screenshot 10" src="https://github.com/user-attachments/assets/df6240fa-0856-476a-99bf-516061c8b78f" />
 
-The following Linux commands were practised during the session:
+**Connection Note:** Copy the public DNS and open it in Git Bash to get connected to the Linux instance using SSH.
+
+### 4. Linux Basic Commands
 
 | S.No | Command | Description |
-|---:|---|---|
+|---|---|---|
 | 1 | `pwd` | Displays the present working directory. |
 | 2 | `ls` | Lists files and directories. |
 | 3 | `ls -a` | Displays all files, including hidden files. |
@@ -84,14 +87,14 @@ The following Linux commands were practised during the session:
 | 19 | `hostname` | Displays the system's hostname. |
 | 20 | `date` | Displays the current system date and time. |
 
-## 5. Key Learnings
+### 5. Key Learnings
 
 - Understood AWS EC2 and Spot Instances.
 - Learned how to connect to a Linux cloud instance using SSH through Git Bash.
 - Understood the Linux file system and directory navigation.
-- Practiced basic Linux commands to view and manage files and directories.
+- Practised basic Linux commands to view and manage files and directories.
 - Learned to access file information and command documentation using Linux commands.
 
-## 6. Outcome
+### 6. Outcome
 
-By the end of Day 2, I gained a basic understanding of AWS EC2 Spot Instances and learned how to connect to a Linux cloud instance using SSH through Git Bash. I also learned and explored essential Linux commands for navigating directories, managing files, and checking system information.
+By the end of Day 2, I gained a basic understanding of AWS EC2 Spot Instances and learned how to connect to a Linux cloud instance using SSH through Git Bash. I also explored essential Linux commands for navigating directories, managing files, and checking system information.
