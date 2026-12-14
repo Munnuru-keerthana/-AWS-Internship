@@ -1,3 +1,16 @@
+<img width="1375" height="299" alt="Screenshot_13" src="https://github.com/user-attachments/assets/380dfa5d-37e0-4aa4-8761-436c6c35d6a3" />
+<img width="1380" height="564" alt="Screenshot_12" src="https://github.com/user-attachments/assets/ced109e0-dad1-4bb9-90c0-3b69068e10a7" />
+<img width="1380" height="581" alt="Screenshot_11" src="https://github.com/user-attachments/assets/2e37285b-154c-4b20-bcfc-18f036d67b6c" />
+<img width="1380" height="507" alt="Screenshot_10" src="https://github.com/user-attachments/assets/d7b002b4-ddc3-4e8e-b683-e97925a2e247" />
+<img width="1378" height="653" alt="Screenshot_09" src="https://github.com/user-attachments/assets/7723c177-c24d-46d1-baeb-67337e599119" />
+<img width="1380" height="572" alt="Screenshot_08" src="https://github.com/user-attachments/assets/c7f4a317-4d01-49b6-ad76-3436e680f012" />
+<img width="1379" height="610" alt="Screenshot_07" src="https://github.com/user-attachments/assets/53c2793e-76ff-4641-bff4-7a3f43d8bdf2" />
+<img width="1380" height="485" alt="Screenshot_06" src="https://github.com/user-attachments/assets/cb5a51c5-b7f3-419e-9147-83bc10080ad1" />
+<img width="1379" height="476" alt="Screenshot_05" src="https://github.com/user-attachments/assets/05230791-3ab3-4a93-b4e9-c564e23b6713" />
+<img width="1253" height="618" alt="Screenshot_04" src="https://github.com/user-attachments/assets/088a32b7-6608-42d2-b4fc-e207f8f7e961" />
+<img width="1253" height="616" alt="Screenshot_03" src="https://github.com/user-attachments/assets/59373f67-ac9a-412a-9e04-664b16441668" />
+<img width="1380" height="682" alt="Screenshot_02" src="https://github.com/user-attachments/assets/f676b6c5-6373-4ae7-8515-91acf71d8ae7" />
+<img width="1380" height="669" alt="Screenshot_01" src="https://github.com/user-attachments/assets/2d442f4c-3ce2-4069-b50a-cd7c3ab3d903" />
 # INTERNSHIP DAILY REPORT
 
 ## DAY 3 – Amazon S3 (Buckets and Objects)
