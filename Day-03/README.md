@@ -2,7 +2,7 @@
 
 ## DAY 3 – Amazon S3 (Buckets and Objects)
 
-### STU-00043
+**Student ID: STU-00043**
 
 ## 1. Objective
 
