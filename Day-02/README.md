@@ -1,4 +1,4 @@
-<img width="1300" height="665" alt="Screenshot_10" src="https://github.com/user-attachments/assets/103e8967-808a-48c1-be15-5bbd9d55d72a" /># Internship Daily Report
+# Internship Daily Report
 
 ## Day 2 – AWS EC2 Spot Instances and Linux Commands
 **Student ID:** STU-00043
