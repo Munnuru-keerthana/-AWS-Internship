@@ -1,16 +1,3 @@
-<img width="1375" height="299" alt="Screenshot_13" src="https://github.com/user-attachments/assets/380dfa5d-37e0-4aa4-8761-436c6c35d6a3" />
-<img width="1380" height="564" alt="Screenshot_12" src="https://github.com/user-attachments/assets/ced109e0-dad1-4bb9-90c0-3b69068e10a7" />
-<img width="1380" height="581" alt="Screenshot_11" src="https://github.com/user-attachments/assets/2e37285b-154c-4b20-bcfc-18f036d67b6c" />
-<img width="1380" height="507" alt="Screenshot_10" src="https://github.com/user-attachments/assets/d7b002b4-ddc3-4e8e-b683-e97925a2e247" />
-<img width="1378" height="653" alt="Screenshot_09" src="https://github.com/user-attachments/assets/7723c177-c24d-46d1-baeb-67337e599119" />
-<img width="1380" height="572" alt="Screenshot_08" src="https://github.com/user-attachments/assets/c7f4a317-4d01-49b6-ad76-3436e680f012" />
-<img width="1379" height="610" alt="Screenshot_07" src="https://github.com/user-attachments/assets/53c2793e-76ff-4641-bff4-7a3f43d8bdf2" />
-<img width="1380" height="485" alt="Screenshot_06" src="https://github.com/user-attachments/assets/cb5a51c5-b7f3-419e-9147-83bc10080ad1" />
-<img width="1379" height="476" alt="Screenshot_05" src="https://github.com/user-attachments/assets/05230791-3ab3-4a93-b4e9-c564e23b6713" />
-<img width="1253" height="618" alt="Screenshot_04" src="https://github.com/user-attachments/assets/088a32b7-6608-42d2-b4fc-e207f8f7e961" />
-<img width="1253" height="616" alt="Screenshot_03" src="https://github.com/user-attachments/assets/59373f67-ac9a-412a-9e04-664b16441668" />
-<img width="1380" height="682" alt="Screenshot_02" src="https://github.com/user-attachments/assets/f676b6c5-6373-4ae7-8515-91acf71d8ae7" />
-<img width="1380" height="669" alt="Screenshot_01" src="https://github.com/user-attachments/assets/2d442f4c-3ce2-4069-b50a-cd7c3ab3d903" />
 # INTERNSHIP DAILY REPORT
 
 ## DAY 3 – Amazon S3 (Buckets and Objects)
@@ -57,55 +44,55 @@ The following screenshots are taken from the practical work document provided fo
 
 ### Screenshot 1 – AWS Management Console and Searching for Amazon S3 Service
 
-<img width="600" alt="Screenshot 1" src="PASTE_IMAGE_URL_1_HERE" />
+<img width="600" alt="Screenshot 1" src="https://github.com/user-attachments/assets/2d442f4c-3ce2-4069-b50a-cd7c3ab3d903" />
 
 ### Screenshot 2 – Amazon S3 Dashboard and Create Bucket Option
 
-<img width="600" alt="Screenshot 2" src="PASTE_IMAGE_URL_2_HERE" />
+<img width="600" alt="Screenshot 2" src="https://github.com/user-attachments/assets/f676b6c5-6373-4ae7-8515-91acf71d8ae7" />
 
 ### Screenshot 3 – Bucket Type Selection, Namespace Configuration and Bucket Name Entry
 
-<img width="600" alt="Screenshot 3" src="PASTE_IMAGE_URL_3_HERE" />
+<img width="600" alt="Screenshot 3" src="https://github.com/user-attachments/assets/59373f67-ac9a-412a-9e04-664b16441668" />
 
 ### Screenshot 4 – Object Ownership Configuration and Block Public Access Settings
 
-<img width="600" alt="Screenshot 4" src="PASTE_IMAGE_URL_4_HERE" />
+<img width="600" alt="Screenshot 4" src="https://github.com/user-attachments/assets/088a32b7-6608-42d2-b4fc-e207f8f7e961" />
 
 ### Screenshot 5 – Default Encryption, Server-Side Encryption and Storage Class Configuration
 
-<img width="600" alt="Screenshot 5" src="PASTE_IMAGE_URL_5_HERE" />
+<img width="600" alt="Screenshot 5" src="https://github.com/user-attachments/assets/05230791-3ab3-4a93-b4e9-c564e23b6713" />
 
 ### Screenshot 6 – Successful Creation of the First S3 Bucket
 
-<img width="600" alt="Screenshot 6" src="PASTE_IMAGE_URL_6_HERE" />
+<img width="600" alt="Screenshot 6" src="https://github.com/user-attachments/assets/cb5a51c5-b7f3-419e-9147-83bc10080ad1" />
 
 ### Screenshot 7 – Creating the Second S3 Bucket Using Account Regional Namespace
 
-<img width="600" alt="Screenshot 7" src="PASTE_IMAGE_URL_7_HERE" />
+<img width="600" alt="Screenshot 7" src="https://github.com/user-attachments/assets/53c2793e-76ff-4641-bff4-7a3f43d8bdf2" />
 
 ### Screenshot 8 – Successful Creation of the Second S3 Bucket with a Custom Name
 
-<img width="600" alt="Screenshot 8" src="PASTE_IMAGE_URL_8_HERE" />
+<img width="600" alt="Screenshot 8" src="https://github.com/user-attachments/assets/c7f4a317-4d01-49b6-ad76-3436e680f012" />
 
 ### Screenshot 9 – Opening the S3 Bucket and Selecting the Upload Option to Add an Object
 
-<img width="600" alt="Screenshot 9" src="PASTE_IMAGE_URL_9_HERE" />
+<img width="600" alt="Screenshot 9" src="https://github.com/user-attachments/assets/7723c177-c24d-46d1-baeb-67337e599119" />
 
 ### Screenshot 10 – Selecting a File from the Computer and Configuring the Upload Destination
 
-<img width="600" alt="Screenshot 10" src="PASTE_IMAGE_URL_10_HERE" />
+<img width="600" alt="Screenshot 10" src="https://github.com/user-attachments/assets/d7b002b4-ddc3-4e8e-b683-e97925a2e247" />
 
 ### Screenshot 11 – Successful File Upload and Upload Status Confirmation
 
-<img width="600" alt="Screenshot 11" src="PASTE_IMAGE_URL_11_HERE" />
+<img width="600" alt="Screenshot 11" src="https://github.com/user-attachments/assets/2e37285b-154c-4b20-bcfc-18f036d67b6c" />
 
 ### Screenshot 12 – Viewing the Uploaded S3 Object and Checking Its Properties and Details
 
-<img width="600" alt="Screenshot 12" src="PASTE_IMAGE_URL_12_HERE" />
+<img width="600" alt="Screenshot 12" src="https://github.com/user-attachments/assets/ced109e0-dad1-4bb9-90c0-3b69068e10a7" />
 
 ### Screenshot 13 – Accessing the Uploaded Object's URL Through a Web Browser
 
-<img width="600" alt="Screenshot 13" src="PASTE_IMAGE_URL_13_HERE" />
+<img width="600" alt="Screenshot 13" src="https://github.com/user-attachments/assets/380dfa5d-37e0-4aa4-8761-436c6c35d6a3" />
 
 ## 4. Key Learnings
 
