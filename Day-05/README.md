@@ -1,4 +1,4 @@
-<div align="center">
+
 
 # INTERNSHIP DAILY REPORT
 
@@ -8,7 +8,7 @@
 
 ---
 
-</div>
+
 
 ## 1. OBJECTIVE
 
@@ -277,8 +277,8 @@ This practical session provided hands-on experience with the basic networking co
 
 ---
 
-<div align="center">
+
 
 **END OF DAY 5 REPORT**
 
-</div>
+
