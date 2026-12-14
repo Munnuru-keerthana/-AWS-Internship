@@ -1,4 +1,4 @@
-<div align="center">
+
 
 # INTERNSHIP DAILY REPORT
 
@@ -8,7 +8,7 @@
 
 ---
 
-</div>
+
 
 ## 1. OBJECTIVE
 
