@@ -10,7 +10,7 @@ To understand Git version control and learn how to manage project files using Gi
 
 ### Git Workflow – Four Stages
 
-<img width="900" alt="Git workflow – four stages" src="https://github.com/user-attachments/assets/3716be5f-4571-417b-b199-ade7f0b1efcd" />
+<img width="700" alt="Git workflow – four stages" src="https://github.com/user-attachments/assets/3716be5f-4571-417b-b199-ade7f0b1efcd" />
 
 Git follows a four-stage workflow to manage and track changes made to project files. Each stage performs a specific role in the process of saving and sharing code.
 
@@ -59,39 +59,39 @@ The remote repository stores the project files online using platforms such as Gi
 
 ### Screenshot 1 – Creating a New Project Folder Named Day-04-Git-Practice
 
-<img width="1000" alt="Screenshot 1" src="https://github.com/user-attachments/assets/9d238b47-5dfb-48ef-ade0-bb5334fc9e00" />
+<img width="600" alt="Screenshot 1" src="https://github.com/user-attachments/assets/9d238b47-5dfb-48ef-ade0-bb5334fc9e00" />
 
 ### Screenshot 2 – Opening the Day-04-Git-Practice Folder in Visual Studio Code
 
-<img width="1000" alt="Screenshot 2" src="https://github.com/user-attachments/assets/aab3015d-6428-4950-b472-7cac376ba37a" />
+<img width="600" alt="Screenshot 2" src="https://github.com/user-attachments/assets/aab3015d-6428-4950-b472-7cac376ba37a" />
 
 ### Screenshot 3 – Initializing a Git Repository Using the `git init` Command
 
-<img width="1000" alt="Screenshot 3" src="https://github.com/user-attachments/assets/5b32a3b0-9024-4644-b2ae-e93fe6257390" />
+<img width="600" alt="Screenshot 3" src="https://github.com/user-attachments/assets/5b32a3b0-9024-4644-b2ae-e93fe6257390" />
 
 ### Screenshot 4 – Checking Repository Status Using the `git status` Command
 
-<img width="1000" alt="Screenshot 4" src="https://github.com/user-attachments/assets/d4592b82-bea5-4162-8a4f-e9d06b1d51e1" />
+<img width="600" alt="Screenshot 4" src="https://github.com/user-attachments/assets/d4592b82-bea5-4162-8a4f-e9d06b1d51e1" />
 
 ### Screenshot 5 – Adding the `index.html` File to the Staging Area Using the `git add` Command
 
-<img width="1000" alt="Screenshot 5" src="https://github.com/user-attachments/assets/18800ed7-7d8d-4e02-92bb-911122f561ec" />
+<img width="600" alt="Screenshot 5" src="https://github.com/user-attachments/assets/18800ed7-7d8d-4e02-92bb-911122f561ec" />
 
 ### Screenshot 6 – Committing Changes to the Local Repository Using the `git commit` Command
 
-<img width="1000" alt="Screenshot 6" src="https://github.com/user-attachments/assets/cebff3f1-f3fe-4695-b2b8-d32b66d99b08" />
+<img width="600" alt="Screenshot 6" src="https://github.com/user-attachments/assets/cebff3f1-f3fe-4695-b2b8-d32b66d99b08" />
 
 ### Screenshot 7 – Creating a New GitHub Repository Named Day-04-Git-Practice
 
-<img width="1000" alt="Screenshot 7" src="https://github.com/user-attachments/assets/6ce87280-a7d8-40c9-a283-adc887cac05a" />
+<img width="600" alt="Screenshot 7" src="https://github.com/user-attachments/assets/6ce87280-a7d8-40c9-a283-adc887cac05a" />
 
 ### Screenshot 8 – Connecting the Local Git Repository to GitHub and Verifying the Remote Repository URL
 
-<img width="1000" alt="Screenshot 8" src="https://github.com/user-attachments/assets/da88e3b6-7fe8-4f99-a1c9-8c93e140d28d" />
+<img width="600" alt="Screenshot 8" src="https://github.com/user-attachments/assets/da88e3b6-7fe8-4f99-a1c9-8c93e140d28d" />
 
 ### Screenshot 9 – Pushing Project Files to GitHub Using the `git push` Command
 
-<img width="1000" alt="Screenshot 9" src="https://github.com/user-attachments/assets/5a9c7ab5-edb0-4c0c-890e-296a71b5e0af" />
+<img width="600" alt="Screenshot 9" src="https://github.com/user-attachments/assets/5a9c7ab5-edb0-4c0c-890e-296a71b5e0af" />
 
 ## 4. Key Learnings
 
