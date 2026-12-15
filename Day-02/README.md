@@ -1,4 +1,4 @@
-# Internship Daily Report
+# INTERNSHIP DAILY REPORT
 
 ## Day 2 – AWS EC2 Spot Instances and Linux Commands
 **Student ID:** STU-00043
