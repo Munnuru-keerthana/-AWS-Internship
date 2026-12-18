@@ -1,6 +1,8 @@
 # INTERNSHIP DAILY REPORT
 
-## DAY 10 – DOCKER FUNDAMENTALS AND IMPLEMENTATION (STU-00043)
+## DAY 10 – DOCKER FUNDAMENTALS AND IMPLEMENTATION 
+
+**Student ID:** STU-00043 
 
 ## 1. Objective
 
@@ -239,6 +241,7 @@ sudo docker ps
 <p align="center">
   <img width="600" alt="Nginx Browser Test" src="https://github.com/user-attachments/assets/a038f43a-ba82-48f5-ac33-deb76b9e581f" />
 </p>
+
 ### Screenshot 6 – Checking Nginx Container Logs
 
 The logs of the running Nginx container were examined to verify that the web server started successfully and to view browser requests received by the server.
