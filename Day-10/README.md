@@ -7,6 +7,7 @@
 The objective of Day 10 was to understand the fundamentals of Docker and containerization. The session focused on understanding containers, comparing Docker with Virtual Machines, learning about Docker architecture, Docker Registry, Docker Hub and container lifecycle operations.
 
 Practical implementation was also performed by installing Docker on an AWS EC2 instance, running containers and deploying a Spring Boot application using a custom Docker image.
+
 ## 2. Topics Covered
 
 ### 2.1 Containerization
@@ -101,7 +102,9 @@ Docker Engine is the core technology responsible for building, running and manag
 
 **Docker Architecture Diagram:**
 
-<img width="700" alt="Docker Architecture" src="https://github.com/user-attachments/assets/33c7cc2d-c305-4177-8203-17c81eab4018" />
+<p align="center">
+  <img width="700" alt="Docker Architecture" src="https://github.com/user-attachments/assets/33c7cc2d-c305-4177-8203-17c81eab4018" />
+</p>
 
 ### 2.8 Docker Registry
 
@@ -131,7 +134,10 @@ A container can be created, started, paused, resumed, stopped and removed using 
 
 **Docker Container Lifecycle Diagram:**
 
-<img width="700" alt="Docker Container Lifecycle" src="https://github.com/user-attachments/assets/3e7e88eb-f014-4880-aca2-5095cf6bf583" />
+<p align="center">
+  <img width="700" alt="Docker Container Lifecycle" src="https://github.com/user-attachments/assets/3e7e88eb-f014-4880-aca2-5095cf6bf583" />
+</p>
+
 ## 3. Practical Implementation
 
 The practical session was performed using an Ubuntu-based AWS EC2 instance. Docker was installed and configured, followed by image management, container lifecycle operations and deployment of a Spring Boot application.
@@ -140,7 +146,9 @@ The practical session was performed using an Ubuntu-based AWS EC2 instance. Dock
 
 The AWS EC2 instance used for the Docker practical was checked in the AWS Management Console. The instance state and network details were reviewed before connecting to the Ubuntu server.
 
-<img width="600" alt="AWS EC2 Instance Details" src="https://github.com/user-attachments/assets/af8e8b3a-8da4-4e73-bbce-94232cb03916" />
+<p align="center">
+  <img width="600" alt="AWS EC2 Instance Details" src="https://github.com/user-attachments/assets/af8e8b3a-8da4-4e73-bbce-94232cb03916" />
+</p>
 
 ### Screenshot 2 – SSH Connection and Accessing the Project
 
@@ -156,11 +164,15 @@ ls
 
 **SSH Connection:**
 
-<img width="600" alt="SSH Connection" src="https://github.com/user-attachments/assets/56242ec0-5d2b-4ba5-b89e-282a7a64005f" />
+<p align="center">
+  <img width="600" alt="SSH Connection" src="https://github.com/user-attachments/assets/56242ec0-5d2b-4ba5-b89e-282a7a64005f" />
+</p>
 
 **Project Directory:**
 
-<img width="600" alt="Project Directory" src="https://github.com/user-attachments/assets/81ad8afb-f4d9-45f9-906b-f0f0aa002cfc" />
+<p align="center">
+  <img width="600" alt="Project Directory" src="https://github.com/user-attachments/assets/81ad8afb-f4d9-45f9-906b-f0f0aa002cfc" />
+</p>
 
 ### Screenshot 3 – Docker Installation and Service Configuration
 
@@ -179,11 +191,15 @@ docker --version
 
 **Docker Installation:**
 
-<img width="600" alt="Docker Installation" src="https://github.com/user-attachments/assets/3bae949b-ba6e-4cd6-98a1-00d1d469b291" />
+<p align="center">
+  <img width="600" alt="Docker Installation" src="https://github.com/user-attachments/assets/3bae949b-ba6e-4cd6-98a1-00d1d469b291" />
+</p>
 
 **Docker Service Status:**
 
-<img width="600" alt="Docker Service Status" src="https://github.com/user-attachments/assets/e9f48525-54b1-4ed4-a2d0-8367844bd1e4" />
+<p align="center">
+  <img width="600" alt="Docker Service Status" src="https://github.com/user-attachments/assets/e9f48525-54b1-4ed4-a2d0-8367844bd1e4" />
+</p>
 
 ### Screenshot 4 – Running the Hello World Container
 
@@ -195,7 +211,9 @@ The hello-world image was downloaded from Docker Hub and executed to verify that
 sudo docker run hello-world
 ```
 
-<img width="600" alt="Hello World Container" src="https://github.com/user-attachments/assets/5933d894-e31f-4bad-875b-95b4d0cc48c4" />
+<p align="center">
+  <img width="600" alt="Hello World Container" src="https://github.com/user-attachments/assets/5933d894-e31f-4bad-875b-95b4d0cc48c4" />
+</p>
 
 ### Screenshot 5 – Nginx Container Deployment and Network Configuration
 
@@ -212,12 +230,15 @@ sudo docker ps
 
 **Security Group Configuration:**
 
-<img width="600" alt="Security Group Rule" src="https://github.com/user-attachments/assets/0b95b168-0d83-4c11-a085-613fd24a9341" />
+<p align="center">
+  <img width="600" alt="Security Group Rule" src="https://github.com/user-attachments/assets/0b95b168-0d83-4c11-a085-613fd24a9341" />
+</p>
 
 **Nginx Browser Testing:**
 
-<img width="600" alt="Nginx Browser Test" src="https://github.com/user-attachments/assets/a038f43a-ba82-48f5-ac33-deb76b9e581f" />
-
+<p align="center">
+  <img width="600" alt="Nginx Browser Test" src="https://github.com/user-attachments/assets/a038f43a-ba82-48f5-ac33-deb76b9e581f" />
+</p>
 ### Screenshot 6 – Checking Nginx Container Logs
 
 The logs of the running Nginx container were examined to verify that the web server started successfully and to view browser requests received by the server.
@@ -228,7 +249,9 @@ The logs of the running Nginx container were examined to verify that the web ser
 sudo docker logs my-nginx
 ```
 
-<img width="600" alt="Nginx Container Logs" src="https://github.com/user-attachments/assets/8c5c0480-1648-4f13-b220-ec8a5771877a" />
+<p align="center">
+  <img width="600" alt="Nginx Container Logs" src="https://github.com/user-attachments/assets/8c5c0480-1648-4f13-b220-ec8a5771877a" />
+</p>
 
 ### Screenshot 7 – Accessing the Nginx Container and Web Files
 
@@ -245,7 +268,9 @@ cat index.html
 exit
 ```
 
-<img width="600" alt="Accessing Nginx Container Files" src="https://github.com/user-attachments/assets/725b9854-b9fb-489a-86a1-17f4739eaca9" />
+<p align="center">
+  <img width="600" alt="Accessing Nginx Container Files" src="https://github.com/user-attachments/assets/725b9854-b9fb-489a-86a1-17f4739eaca9" />
+</p>
 
 ### Screenshot 8 – Docker Container Lifecycle and Image Management
 
@@ -258,12 +283,15 @@ sudo docker stop my-nginx
 sudo docker ps -a
 sudo docker start my-nginx
 sudo docker restart my-nginx
+sudo docker stop my-nginx
 sudo docker rm my-nginx
 sudo docker images
 sudo docker rmi nginx
 ```
 
-<img width="600" alt="Container Lifecycle Commands" src="https://github.com/user-attachments/assets/32593a91-0497-4cef-abfb-7aa8dfaf1d59" />
+<p align="center">
+  <img width="600" alt="Container Lifecycle Commands" src="https://github.com/user-attachments/assets/32593a91-0497-4cef-abfb-7aa8dfaf1d59" />
+</p>
 
 ### Screenshot 9 – Building and Running a Custom Docker Image
 
@@ -281,11 +309,15 @@ sudo docker logs workshop-container
 
 **Building Custom Docker Image:**
 
-<img width="600" alt="Building Custom Docker Image" src="https://github.com/user-attachments/assets/9858258a-b5de-437a-911a-8768012f0a7e" />
+<p align="center">
+  <img width="600" alt="Building Custom Docker Image" src="https://github.com/user-attachments/assets/9858258a-b5de-437a-911a-8768012f0a7e" />
+</p>
 
 **Spring Boot Application Logs:**
 
-<img width="600" alt="Spring Boot Container Logs" src="https://github.com/user-attachments/assets/5c1cf9d0-225c-42fd-84ca-aa39de71077b" />
+<p align="center">
+  <img width="600" alt="Spring Boot Container Logs" src="https://github.com/user-attachments/assets/5c1cf9d0-225c-42fd-84ca-aa39de71077b" />
+</p>
 
 ### Screenshot 10 – Custom Application Browser Testing and Final Verification
 
@@ -303,11 +335,16 @@ http://13.55.182.124:8081
 
 **Course Registration Portal:**
 
-<img width="600" alt="Course Registration Portal" src="https://github.com/user-attachments/assets/bcf7f808-9312-4aaf-8842-6ccaec1d4c79" />
+<p align="center">
+  <img width="600" alt="Course Registration Portal" src="https://github.com/user-attachments/assets/bcf7f808-9312-4aaf-8842-6ccaec1d4c79" />
+</p>
 
 **Final Container Status:**
 
-<img width="600" alt="Final Container Status" src="https://github.com/user-attachments/assets/5e1d0eec-4f96-44b0-9bfc-fee6c14e25f1" />
+<p align="center">
+  <img width="600" alt="Final Container Status" src="https://github.com/user-attachments/assets/5e1d0eec-4f96-44b0-9bfc-fee6c14e25f1" />
+</p>
+
 ## 4. Key Learnings
 
 - Understood the fundamentals of Docker, containerization and the features of containers.
