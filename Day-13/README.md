@@ -131,18 +131,69 @@ fi
 
 cd ~/workshop_app
 
-mvn -B clean verify sonar:sonar -Dsonar.projectKey=workshop-app -Dsonar.projectName=workshop-app -Dsonar.host.url="$SONAR_HOST_URL" -Dsonar.token="$SONAR_TOKEN"
+
 ```
 
-<img width="998" height="272" alt="Screenshot 9 - Configuring the SonarQube URL and Running Maven Analysis" src="https://github.com/user-attachments/assets/a330f9b2-4ea4-4769-89d2-8d7e0940d265" />
+<img width="997" height="140" alt="image" src="https://github.com/user-attachments/assets/b9561e4b-37a7-4a03-a053-6713e10eb171" />
 
-### Screenshot 10 – Verifying Successful SonarQube Analysis
+
+
+
+---
+### Screenshot 10 – Identifying Code Quality Issues
+
+SonarQube detected two security-related code issues during the initial analysis. One issue was related to the use of a weak TLS protocol, and the other was related to a dynamically formatted SQL query.
+
+<img width="1059" alt="SonarQube detected code quality issues" src="https://github.com/user-attachments/assets/a7719dec-53ca-4014-838f-224ad701dafc" />
+
+### Screenshot 11 – Inspecting the TLS Security Issue
+
+Opened the detected issue in SonarQube and inspected the recommendation. The analysis suggested replacing the outdated TLS protocol with a stronger version, such as TLS 1.2.
+
+<img width="1059" alt="TLS security issue details in SonarQube" src="https://github.com/user-attachments/assets/062ce374-4e64-46d7-9c06-74353b6a1e16" />
+
+### Screenshot 12 – Fixing the TLS Protocol
+
+Updated the SSLContext configuration by replacing TLSv1 with TLSv1.2 to improve the security of the HTTPS connection.
+
+<img width="1059" alt="Updated TLS protocol in PartnerApiConfig.java" src="https://github.com/user-attachments/assets/676e9832-4099-4c3c-bfb5-b5794ad03c8d" />
+
+### Screenshot 13 – Fixing the SQL Query Issue
+
+Modified the search query to use a parameterized SQL statement instead of directly concatenating user input. Used a placeholder (?) and passed the firstName parameter separately through JdbcTemplate.
+
+<img width="1059" alt="Parameterized SQL query in StudentRepository.java" src="https://github.com/user-attachments/assets/d83eecb0-ac78-4057-9374-869e5eb8eebb" />
+
+### Screenshot 14 – Final SonarQube Analysis
+
+After correcting the identified issues, reran the Maven build and SonarQube analysis. The project successfully passed the Quality Gate with zero security, reliability, and maintainability issues.
+
+- Quality Gate: Passed
+- Security Issues: 0
+- Reliability Issues: 0
+- Maintainability Issues: 0
+- Code Coverage: 80.4%
+- Code Duplications: 0.0%
+
+<img width="1059" alt="Final SonarQube project dashboard" src="https://github.com/user-attachments/assets/c83c6d5e-76af-4724-81b3-685e9f72ae38" />
+
+### SS15 – Re-running Maven and SonarQube Analysis
+
+After fixing the identified code quality issues, executed the following Maven command to rebuild the Java application and perform SonarQube analysis.
+
+**Commands:**
+
+```bash
+mvn -B clean verify sonar:sonar -Dsonar.projectKey=workshop-app -Dsonar.projectName=workshop-app -Dsonar.host.url="$SONAR_HOST_URL" -Dsonar.token="$SONAR_TOKEN"
+<img width="997" height="131" alt="image" src="https://github.com/user-attachments/assets/5706e676-f534-4309-a15a-30fa1e5c3a45" />
+
+```
+### Screenshot 16 – Verifying Successful SonarQube Analysis
 
 The Maven output confirmed that the analysis report was generated and uploaded to the SonarQube server. The terminal displayed the analysis dashboard address, reported that the SonarScanner Engine completed successfully, and ended with BUILD SUCCESS.
 
 <img width="998" height="246" alt="Screenshot 10 - Verifying Successful SonarQube Analysis" src="https://github.com/user-attachments/assets/7360f570-2cfc-4915-b5ec-616f95d1c524" />
 
----
 
 ## 3. KEY LEARNINGS
 
