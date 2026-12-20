@@ -61,6 +61,7 @@ After fixing the identified issues, executed the Maven command again to rebuild 
 Reviewed the final SonarQube dashboard and verified that the project passed the Quality Gate with zero security, reliability, and maintainability issues.
 
 ---
+## 3. PRACTICAL IMPLEMENTATION
 
 ### Screenshot 1 – Searching for SonarQube on Docker Hub
 
