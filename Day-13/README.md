@@ -162,7 +162,8 @@ Updated the SSLContext configuration by replacing TLSv1 with TLSv1.2 to improve 
 
 Modified the search query to use a parameterized SQL statement instead of directly concatenating user input. Used a placeholder (?) and passed the firstName parameter separately through JdbcTemplate.
 
-<img width="1059" alt="Parameterized SQL query in StudentRepository.java" src="https://github.com/user-attachments/assets/d83eecb0-ac78-4057-9374-869e5eb8eebb" />
+<img width="1059" height="622" alt="image" src="https://github.com/user-attachments/assets/20961d18-b216-4f5e-8a01-abad17dc0c7f" />
+
 
 ### Screenshot 14 – Final SonarQube Analysis
 
@@ -177,7 +178,7 @@ After correcting the identified issues, reran the Maven build and SonarQube anal
 
 <img width="1059" alt="Final SonarQube project dashboard" src="https://github.com/user-attachments/assets/c83c6d5e-76af-4724-81b3-685e9f72ae38" />
 
-### SS15 – Re-running Maven and SonarQube Analysis
+### Screenshot 15 – Re-running Maven and SonarQube Analysis
 
 After fixing the identified code quality issues, executed the following Maven command to rebuild the Java application and perform SonarQube analysis.
 
@@ -185,9 +186,10 @@ After fixing the identified code quality issues, executed the following Maven co
 
 ```bash
 mvn -B clean verify sonar:sonar -Dsonar.projectKey=workshop-app -Dsonar.projectName=workshop-app -Dsonar.host.url="$SONAR_HOST_URL" -Dsonar.token="$SONAR_TOKEN"
-<img width="997" height="131" alt="image" src="https://github.com/user-attachments/assets/5706e676-f534-4309-a15a-30fa1e5c3a45" />
-
 ```
+<img width="997" height="131" alt="Maven SonarQube analysis" src="https://github.com/user-attachments/assets/5706e676-f534-4309-a15a-30fa1e5c3a45" />
+
+
 ### Screenshot 16 – Verifying Successful SonarQube Analysis
 
 The Maven output confirmed that the analysis report was generated and uploaded to the SonarQube server. The terminal displayed the analysis dashboard address, reported that the SonarScanner Engine completed successfully, and ended with BUILD SUCCESS.
