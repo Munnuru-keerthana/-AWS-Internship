@@ -40,6 +40,26 @@ Maven was used to clean the project, compile and verify it, and invoke the Sonar
 
 SONAR_HOST_URL stores the SonarQube server address, while SONAR_TOKEN stores the authentication token in the current terminal session. The token input is hidden to avoid displaying it.
 
+### 8. SonarQube Code Quality Issues
+
+Inspected the issues detected by SonarQube during the initial code analysis. Identified security-related issues in the Java source files.
+
+### 9. TLS Protocol Improvement
+
+Updated the SSLContext configuration in `PartnerApiConfig.java` by replacing the outdated TLSv1 protocol with TLSv1.2 to improve connection security.
+
+### 10. SQL Query Parameterization
+
+Modified the search query in `StudentRepository.java` by using a parameterized SQL statement with a placeholder (?) instead of directly concatenating user input.
+
+### 11. Maven Rebuild and Re-analysis
+
+After fixing the identified issues, executed the Maven command again to rebuild the application, run tests, and perform SonarQube analysis.
+
+### 12. Quality Gate and Final Analysis
+
+Reviewed the final SonarQube dashboard and verified that the project passed the Quality Gate with zero security, reliability, and maintainability issues.
+
 ---
 
 ### Screenshot 1 – Searching for SonarQube on Docker Hub
@@ -58,6 +78,8 @@ The SonarQube documentation was reviewed to understand the Docker configuration.
 docker run --name sonarqube-custom -p 9000:9000 sonarqube:community
 
 <img width="824" height="368" alt="Screenshot 2" src="https://github.com/user-attachments/assets/8badb5a6-b8ec-4454-80fd-e22207cb9436" />
+
+
 ### Screenshot 3 – Configuring the EC2 Security Group
 
 The inbound rules of the EC2 instance's security group were opened in the AWS console. A rule for TCP port 9000 was present so that the SonarQube web interface could be accessed through the EC2 public address.
