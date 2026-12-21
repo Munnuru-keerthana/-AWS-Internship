@@ -114,17 +114,8 @@ IAM policies are written in JSON format and contain different elements.
 - **Resource:** Identifies the AWS resources covered by the policy.
 - **Condition:** Specifies additional conditions for applying permissions.
 
-### 10. Principle of Least Privilege
 
-The Principle of Least Privilege means providing users with only the permissions required to complete their tasks.
-
-- Users should receive minimum necessary permissions.
-- Unnecessary administrative access should be avoided.
-- It reduces accidental changes to resources.
-- It limits the impact of compromised accounts.
-- Permissions should be reviewed regularly.
-
-### 11. Multi-Factor Authentication (MFA)
+### 10. Multi-Factor Authentication (MFA)
 
 Multi-Factor Authentication adds an additional verification step during login.
 
@@ -134,7 +125,7 @@ Multi-Factor Authentication adds an additional verification step during login.
 - It protects accounts even if passwords are compromised.
 - MFA is especially important for privileged accounts and the root user.
 
-### 12. Root User and IAM User
+### 11. Root User and IAM User
 
 AWS provides a root user and IAM users for account access.
 
@@ -174,18 +165,14 @@ The AWS Management Console was opened and the IAM service was selected. From the
 
 ### Screenshot 2 – Entering the IAM Username
 
-In the Specify User Details step, the username `test` was entered in the username field. This name identifies the IAM user within the AWS account. After entering the username, the Next button was selected to continue to the permission settings.
-
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c43e88c4-7e86-4cd4-bdff-40a5470f9279" width="720" alt="Entering IAM Username">
+  <img src="https://github.com/user-attachments/assets/487ca269-c48a-48ec-b0d7-ff02384c004c" width="720" alt="Entering IAM Username">
 </p>
 
 ### Screenshot 3 – Selecting the Permission Option
 
-In the Set Permissions step, the Attach Policies Directly option was selected. This option allows a managed IAM policy to be attached directly to the new user. The available policies were reviewed before proceeding to the next step.
-
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/487ca269-c48a-48ec-b0d7-ff02384c004c" width="720" alt="Selecting IAM Permissions">
+  <img src="https://github.com/user-attachments/assets/c43e88c4-7e86-4cd4-bdff-40a5470f9279" width="720" alt="Selecting IAM Permissions">
 </p>
 
 ### Screenshot 4 – Reviewing the User Details
