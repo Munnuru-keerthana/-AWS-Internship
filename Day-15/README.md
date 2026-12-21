@@ -165,11 +165,15 @@ The AWS Management Console was opened and the IAM service was selected. From the
 
 ### Screenshot 2 – Entering the IAM Username
 
+In the Specify User Details step, the username `test` was entered in the username field. This name identifies the IAM user within the AWS account. After entering the username, the Next button was selected to continue to the permission settings.
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/487ca269-c48a-48ec-b0d7-ff02384c004c" width="720" alt="Entering IAM Username">
 </p>
 
 ### Screenshot 3 – Selecting the Permission Option
+
+In the Set Permissions step, the Attach Policies Directly option was selected. This option allows a managed IAM policy to be attached directly to the new user. The available policies were reviewed before proceeding to the next step.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c43e88c4-7e86-4cd4-bdff-40a5470f9279" width="720" alt="Selecting IAM Permissions">
