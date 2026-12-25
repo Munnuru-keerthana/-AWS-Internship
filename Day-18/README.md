@@ -1,6 +1,6 @@
 # INTERNSHIP DAILY REPORT
 
-# Day 18 – Jenkins and CI/CD Automation
+# Day 18 – Jenkins Fundamentals and Architecture
  
 **Student ID:** STU-00043  
 ---
