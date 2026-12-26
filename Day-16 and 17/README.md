@@ -1,11 +1,10 @@
-# Day 16 & Day 17 – AWS IAM Roles, Trust Policies and AWS STS
+# Day 16 & Day 17 – AWS IAM User Management, AWS CLI and Amazon S3 Permissions
 
-**Student ID:** STU-00043  
-
+**Student ID:** STU-00043
 
 ## 1. OBJECTIVE
 
-The main objective of these two days was to learn how AWS manages user access and permissions. We learned about IAM users, roles, trust policies and AWS STS. We also worked with AWS CLI and practised creating an S3 bucket, checking its permissions and uploading a file.
+The main objective of these two days was to understand how AWS manages users, access and permissions. We learned about IAM users, roles, trust policies and AWS STS. We also worked with AWS CLI and practised creating an S3 bucket, checking its permissions and uploading a file.
 
 ## 2. TOPICS COVERED
 
@@ -15,11 +14,11 @@ AWS IAM stands for Identity and Access Management. It helps us manage users and 
 
 ### 2. IAM Users and Permissions
 
-An IAM user is created for a person or application that needs to access AWS. We can give permissions to each user based on their work. This helps prevent users from accessing services they do not need.
+An IAM user is created for a person or application that needs to access AWS. We can assign permissions to each user based on their work. This helps prevent users from accessing services they do not need.
 
 ### 3. IAM Roles
 
-An IAM role is used to provide temporary permissions to a user or service. Instead of sharing permanent access keys, an authorized user or service can assume a role and use its permissions for a limited time.
+An IAM role provides temporary permissions to a user or service. An authorized user or service can assume a role and use its permissions for a limited time.
 
 ### 4. Trust Policies
 
@@ -27,11 +26,11 @@ A trust policy tells AWS who is allowed to assume a particular IAM role. It defi
 
 ### 5. Permission Policies
 
-Permission policies define what actions a user or role can perform. For example, they can allow or deny actions such as reading, uploading or deleting files in an S3 bucket.
+Permission policies define what actions a user or role can perform. They can allow or deny actions such as reading, uploading or deleting files in an S3 bucket.
 
 ### 6. AWS Security Token Service (STS)
 
-AWS STS is used to generate temporary security credentials. When a user successfully assumes a role, STS provides temporary credentials that include an access key, secret access key and session token. These credentials expire after a specific time.
+AWS STS generates temporary security credentials. When a user successfully assumes a role, STS provides temporary credentials, including an access key, secret access key and session token. These credentials expire after a specific time.
 
 ### 7. sts:AssumeRole
 
@@ -49,7 +48,7 @@ AWS CLI stands for AWS Command Line Interface. It allows us to work with AWS ser
 
 Amazon S3 is a storage service provided by AWS. It stores data in the form of objects inside buckets. We can upload, download and manage files using the AWS Console or AWS CLI.
 
-### 11. S3 Ownership and Public Access Settings
+### 11. S3 Object Ownership and Public Access Settings
 
 S3 ownership settings help manage who owns the objects stored in a bucket. Public access settings help control whether people outside the AWS account can access the bucket or its objects.
 
@@ -79,7 +78,7 @@ We entered `DEV` as the username. This name is used to identify the IAM user in 
 
 ### Screenshot 4 – Selecting Permissions
 
-In this step, we selected Attach policies directly and chose the required permission policy for the user.
+In this step, we selected **Attach policies directly** and chose the required permission policy for the user.
 
 <img width="960" alt="day16_4" src="https://github.com/user-attachments/assets/a26f9079-9e4a-4191-a9d3-95f64344aeb8" />
 
@@ -169,7 +168,7 @@ aws s3 ls
 
 <img width="454" alt="day16_15" src="https://github.com/user-attachments/assets/07561be1-06fb-4653-8289-b74bf412bc68" />
 
-### Screenshot 16 – Configuring Object Ownership
+### Screenshot 16 – Checking S3 Object Ownership
 
 We checked the ownership settings of our S3 bucket using the following command.
 
@@ -280,9 +279,10 @@ The output showed the READ permission granted to the AllUsers group.
 - Practised configuring AWS CLI and checking the active AWS identity.
 - Learned how to create and manage S3 buckets.
 - Practised checking bucket permissions and uploading files to S3.
+- Understood how bucket ACLs and object ACLs work.
 
 ## 5. FINAL OUTCOME
 
-During these two days, I learned how AWS IAM manages access and how AWS STS provides temporary credentials. I also got practical experience with AWS CLI and Amazon S3.
+During these two days, I learned how AWS IAM manages access and how AWS STS provides temporary credentials. I also gained practical experience with AWS CLI and Amazon S3.
 
 I successfully created an IAM user, configured AWS CLI, verified my AWS identity, created an S3 bucket, checked its permissions and uploaded an HTML file. This practical helped me understand how AWS access management and storage permissions work.
