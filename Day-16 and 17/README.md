@@ -240,19 +240,8 @@ We opened Git Bash in the `git-demo` folder and used the `ls` command to check t
 
 <img width="960" alt="Preparing HTML File" src="https://github.com/user-attachments/assets/c5e6a21e-a176-40f0-bcfc-4ee94803c47b" />
 
-### Screenshot 22 – Uploading the HTML File to S3
 
-We uploaded the `s1.html` file from our local folder to the S3 bucket using the following command.
-
-```bash
-aws s3 cp s1.html s3://s3-demo-bucket-26-12/
-```
-
-The command successfully copied the file to our bucket.
-
-<img width="555" alt="Uploading HTML File to S3" src="https://github.com/user-attachments/assets/568d3ac4-ba12-46f4-a8bb-28f2528b8f35" />
-
-### Screenshot 23 – Checking and Updating the S3 Object ACL
+### Screenshot 22 – Checking and Updating the S3 Object ACL
 
 Finally, we checked the permissions of the uploaded `s1.html` file.
 
@@ -271,6 +260,7 @@ We checked the ACL again to verify the changes.
 ```bash
 aws s3api get-object-acl --bucket s3-demo-bucket-26-12 --key s1.html
 ```
+<img width="555" alt="Uploading HTML File to S3" src="https://github.com/user-attachments/assets/568d3ac4-ba12-46f4-a8bb-28f2528b8f35" />
 
 The output showed the READ permission granted to the AllUsers group.
 
