@@ -169,6 +169,9 @@ We used the following command to list the S3 buckets available in our AWS accoun
 ```bash
 aws s3 ls
 ```
+```bash
+aws s3api get-bucket-ownership-controls --bucket s3-demo-bucket-26-12
+```
 
 We also explored the bucket ownership settings using AWS CLI.
 
@@ -177,10 +180,6 @@ We also explored the bucket ownership settings using AWS CLI.
 ### Screenshot 16 – Checking S3 Object Ownership
 
 We checked the ownership settings of our S3 bucket using the following command.
-
-```bash
-aws s3api get-bucket-ownership-controls --bucket s3-demo-bucket-26-12
-```
 
 This helped us understand how S3 manages ownership of uploaded objects.
 
