@@ -62,63 +62,69 @@ ACL stands for Access Control List. It is used to provide permissions to AWS acc
 
 First, we explored the AWS CLI installation page and learned how to install AWS CLI on a Windows system.
 
-<img width="960" alt="day16_1" src="https://github.com/user-attachments/assets/55fbbc56-fcb3-4eb9-9042-d0bcb007a11d" />
+<img width="960" alt="AWS CLI Installation" src="https://github.com/user-attachments/assets/55fbbc56-fcb3-4eb9-9042-d0bcb007a11d" />
 
 ### Screenshot 2 – Opening IAM Users
 
-We opened the AWS Management Console, searched for IAM and selected the Users section. Then we clicked on Create user to start creating a new IAM user.
+We opened the AWS Management Console, searched for IAM and selected the Users section. Then we clicked Create user to start creating a new IAM user.
 
-<img width="960" alt="day16_2" src="https://github.com/user-attachments/assets/6b0000a5-f820-44f4-a80e-e0d07b30fa04" />
+<img width="960" alt="Opening IAM Users" src="https://github.com/user-attachments/assets/6b0000a5-f820-44f4-a80e-e0d07b30fa04" />
 
 ### Screenshot 3 – Entering the IAM Username
 
 We entered `DEV` as the username. This name is used to identify the IAM user in our AWS account.
 
-<img width="960" alt="day16_3" src="https://github.com/user-attachments/assets/1ed454b5-28de-4cb5-a64e-5fa89c044a97" />
+<img width="960" alt="Entering IAM Username" src="https://github.com/user-attachments/assets/1ed454b5-28de-4cb5-a64e-5fa89c044a97" />
 
-### Screenshot 4 – Selecting Permissions
+### Screenshot 4 – Selecting IAM Permissions
 
 In this step, we selected **Attach policies directly** and chose the required permission policy for the user.
 
-<img width="960" alt="day16_4" src="https://github.com/user-attachments/assets/a26f9079-9e4a-4191-a9d3-95f64344aeb8" />
+<img width="960" alt="Selecting IAM Permissions" src="https://github.com/user-attachments/assets/a26f9079-9e4a-4191-a9d3-95f64344aeb8" />
 
 ### Screenshot 5 – Reviewing and Creating the IAM User
 
 Before creating the user, we checked the entered username and selected permissions. After reviewing the details, we clicked Create user.
 
-<img width="960" alt="day16_5" src="https://github.com/user-attachments/assets/a1123c6f-c458-454b-b597-66e889fd5178" />
+<img width="960" alt="Reviewing IAM User Details" src="https://github.com/user-attachments/assets/a1123c6f-c458-454b-b597-66e889fd5178" />
 
-### Screenshot 6 – Verifying User Creation
+### Screenshot 6 – Verifying IAM User Creation
 
 The AWS Console displayed a success message, and the newly created IAM user was visible in the Users list. This confirmed that the user was created successfully.
 
-<img width="960" alt="day16_6" src="https://github.com/user-attachments/assets/5e9537ac-82a9-4b21-bdfd-ddfdcf1a1f16" />
+<img width="960" alt="Successful IAM User Creation" src="https://github.com/user-attachments/assets/5e9537ac-82a9-4b21-bdfd-ddfdcf1a1f16" />
 
-### Screenshot 7 – Creating an Access Key
+### Screenshot 7 – Creating an IAM Access Key
 
 Next, we opened the Security credentials section of the IAM user and started the process of creating an access key for AWS CLI.
 
-<img width="960" alt="day16_7" src="https://github.com/user-attachments/assets/37dd2334-66e3-4c94-8a53-9d670a126a13" />
+<img width="960" alt="Creating IAM Access Key" src="https://github.com/user-attachments/assets/37dd2334-66e3-4c94-8a53-9d670a126a13" />
 
-### Screenshot 8 – Selecting Access Key Use Case
+### Screenshot 8 – Selecting the Access Key Use Case
 
 We selected the appropriate use case for using the access key through the AWS Command Line Interface.
 
-<img width="779" alt="day16_8" src="https://github.com/user-attachments/assets/a5303a85-0353-4cef-a085-cda86de518af" />
+<img width="779" alt="Selecting Access Key Use Case" src="https://github.com/user-attachments/assets/a5303a85-0353-4cef-a085-cda86de518af" />
 
-### Screenshot 9 – Adding Access Key Description
+### Screenshot 9 – Adding an Access Key Description
 
 We entered a description for the access key so that we could identify its purpose later.
 
-<img width="960" alt="day16_9" src="https://github.com/user-attachments/assets/0fc3630c-ea90-43a5-b176-2f4517908730" />
+<img width="960" alt="Adding Access Key Description" src="https://github.com/user-attachments/assets/0fc3630c-ea90-43a5-b176-2f4517908730" />
 
-### Screenshot 10 – Retrieving the Access Key
+### Screenshot 10 – Generating the Access Key
 
 After completing the steps, AWS generated the access key credentials. We learned that the secret access key is displayed only once, so it must be saved securely.
 
-<img width="960" alt="day16_10" src="https://github.com/user-attachments/assets/e00ea7a9-4967-4681-826d-eae9cd77b3a9" />
+<img width="960" alt="Access Key Generation" src="https://github.com/user-attachments/assets/e00ea7a9-4967-4681-826d-eae9cd77b3a9" />
 
-### Screenshot 11 – Configuring AWS CLI
+### Screenshot 11 – Viewing the Amazon S3 Bucket Dashboard
+
+We opened the Amazon S3 service in the AWS Management Console and viewed the available buckets. We also located the Create bucket option to start creating a new S3 bucket.
+
+<img width="960" alt="Amazon S3 Bucket Dashboard" src="https://github.com/user-attachments/assets/bb530f26-9ecf-4471-b851-fe7f0a882db1" />
+
+### Screenshot 12 – Configuring AWS CLI and Verifying IAM Identity
 
 We opened Git Bash and used the following command to configure AWS CLI.
 
@@ -126,27 +132,23 @@ We opened Git Bash and used the following command to configure AWS CLI.
 aws configure
 ```
 
-It asked us to enter the access key, secret access key, default region and output format.
+The configuration process asked for the access key, secret access key, default region and output format.
 
-<img width="960" alt="day16_11" src="https://github.com/user-attachments/assets/bb530f26-9ecf-4471-b851-fe7f0a882db1" />
-
-### Screenshot 12 – Verifying AWS Identity
-
-After configuration, we used this command to check which AWS identity was connected to our CLI.
+After configuration, we used the following command to verify the identity connected to AWS CLI.
 
 ```bash
 aws sts get-caller-identity
 ```
 
-It displayed the account ID and ARN of the active IAM user.
+It displayed the account ID and ARN of the active IAM identity.
 
-<img width="470" alt="day16_12" src="https://github.com/user-attachments/assets/7b85e402-b745-41ff-8bff-8ae9823bc771" />
+<img width="470" alt="AWS CLI Configuration and Identity Verification" src="https://github.com/user-attachments/assets/7b85e402-b745-41ff-8bff-8ae9823bc771" />
 
-### Screenshot 13 – Opening Amazon S3
+### Screenshot 13 – Configuring a New S3 Bucket
 
-Next, we opened the Amazon S3 service in the AWS Console and selected Create bucket to create a new storage bucket.
+We selected Create bucket in the Amazon S3 console. The bucket creation page was opened, and we reviewed the bucket type, namespace and bucket name settings before creating the bucket.
 
-<img width="960" alt="day16_13" src="https://github.com/user-attachments/assets/ad8ed8b6-81dd-42b4-915d-4a6daea9cf55" />
+<img width="960" alt="S3 Bucket Creation Settings" src="https://github.com/user-attachments/assets/ad8ed8b6-81dd-42b4-915d-4a6daea9cf55" />
 
 ### Screenshot 14 – Creating an S3 Bucket Using AWS CLI
 
@@ -156,17 +158,21 @@ We created an S3 bucket using the following command. We specified the Sydney reg
 aws s3api create-bucket --bucket s3-demo-bucket-26-12 --region ap-southeast-2 --create-bucket-configuration LocationConstraint=ap-southeast-2
 ```
 
-<img width="444" alt="day16_14" src="https://github.com/user-attachments/assets/82c6861d-b633-4c47-ace2-63f0f69a2d4b" />
+The command returned the bucket location and ARN, confirming that the bucket was created.
 
-### Screenshot 15 – Listing Available S3 Buckets
+<img width="444" alt="Creating S3 Bucket Using AWS CLI" src="https://github.com/user-attachments/assets/82c6861d-b633-4c47-ace2-63f0f69a2d4b" />
 
-We used the following command to see the list of S3 buckets available in our AWS account.
+### Screenshot 15 – Listing S3 Buckets and Checking Bucket Settings
+
+We used the following command to list the S3 buckets available in our AWS account.
 
 ```bash
 aws s3 ls
 ```
 
-<img width="454" alt="day16_15" src="https://github.com/user-attachments/assets/07561be1-06fb-4653-8289-b74bf412bc68" />
+We also explored the bucket ownership settings using AWS CLI.
+
+<img width="454" alt="Listing S3 Buckets" src="https://github.com/user-attachments/assets/07561be1-06fb-4653-8289-b74bf412bc68" />
 
 ### Screenshot 16 – Checking S3 Object Ownership
 
@@ -178,11 +184,11 @@ aws s3api get-bucket-ownership-controls --bucket s3-demo-bucket-26-12
 
 This helped us understand how S3 manages ownership of uploaded objects.
 
-<img width="960" alt="day16_16" src="https://github.com/user-attachments/assets/87e8d814-207f-4e60-b315-2a313869d65f" />
+<img width="960" alt="Checking S3 Object Ownership" src="https://github.com/user-attachments/assets/87e8d814-207f-4e60-b315-2a313869d65f" />
 
-### Screenshot 17 – Checking Public Access Block
+### Screenshot 17 – Checking the S3 Public Access Block
 
-We checked the public access block settings of our bucket using this command.
+We checked the public access block settings of our bucket using the following command.
 
 ```bash
 aws s3api get-public-access-block --bucket s3-demo-bucket-26-12
@@ -190,15 +196,15 @@ aws s3api get-public-access-block --bucket s3-demo-bucket-26-12
 
 This helped us understand the settings used to control public access to an S3 bucket.
 
-<img width="396" alt="day16_17" src="https://github.com/user-attachments/assets/85e523a8-ded2-46e0-bc62-208367536f43" />
+<img width="396" alt="Checking S3 Public Access Block" src="https://github.com/user-attachments/assets/85e523a8-ded2-46e0-bc62-208367536f43" />
 
-### Screenshot 18 – Reviewing S3 Permissions in the Console
+### Screenshot 18 – Reviewing S3 Bucket Permissions
 
-We opened the Permissions tab of the bucket and reviewed its public access settings in the AWS Console.
+We opened the Permissions tab of the S3 bucket and reviewed its public access settings in the AWS Management Console.
 
-<img width="961" alt="day16_18" src="https://github.com/user-attachments/assets/8a01a8ce-c938-4b91-aa1c-23fcbfdf19c8" />
+<img width="961" alt="Reviewing S3 Bucket Permissions" src="https://github.com/user-attachments/assets/8a01a8ce-c938-4b91-aa1c-23fcbfdf19c8" />
 
-### Screenshot 19 – Checking Bucket ACL
+### Screenshot 19 – Checking the Bucket ACL
 
 We used the following command to check the permissions assigned to our S3 bucket.
 
@@ -208,9 +214,9 @@ aws s3api get-bucket-acl --bucket s3-demo-bucket-26-12
 
 The output showed that the bucket owner had FULL_CONTROL permission.
 
-<img width="535" alt="day16_19" src="https://github.com/user-attachments/assets/066e8056-8a33-4456-a7ac-48fd80d15502" />
+<img width="535" alt="Checking Bucket ACL" src="https://github.com/user-attachments/assets/066e8056-8a33-4456-a7ac-48fd80d15502" />
 
-### Screenshot 20 – Updating Bucket ACL
+### Screenshot 20 – Updating the Bucket ACL
 
 We used the following command to give public-read permission to the training bucket.
 
@@ -226,17 +232,17 @@ aws s3api get-bucket-acl --bucket s3-demo-bucket-26-12
 
 The output showed READ permission for the AllUsers group.
 
-<img width="442" alt="day16_20" src="https://github.com/user-attachments/assets/1a601617-9334-40b8-9bfd-be7cffac8ef7" />
+<img width="442" alt="Updating Bucket ACL" src="https://github.com/user-attachments/assets/1a601617-9334-40b8-9bfd-be7cffac8ef7" />
 
-### Screenshot 21 – Preparing the HTML File
+### Screenshot 21 – Preparing the HTML File for S3 Upload
 
 We opened Git Bash in the `git-demo` folder and used the `ls` command to check the available files. We prepared `s1.html` as the sample file for uploading to S3.
 
-<img width="960" alt="day16_21" src="https://github.com/user-attachments/assets/c5e6a21e-a176-40f0-bcfc-4ee94803c47b" />
+<img width="960" alt="Preparing HTML File" src="https://github.com/user-attachments/assets/c5e6a21e-a176-40f0-bcfc-4ee94803c47b" />
 
 ### Screenshot 22 – Uploading the HTML File to S3
 
-We uploaded the `s1.html` file from our local folder to the S3 bucket using this command.
+We uploaded the `s1.html` file from our local folder to the S3 bucket using the following command.
 
 ```bash
 aws s3 cp s1.html s3://s3-demo-bucket-26-12/
@@ -244,9 +250,9 @@ aws s3 cp s1.html s3://s3-demo-bucket-26-12/
 
 The command successfully copied the file to our bucket.
 
-<img width="555" alt="day16_22" src="https://github.com/user-attachments/assets/568d3ac4-ba12-46f4-a8bb-28f2528b8f35" />
+<img width="555" alt="Uploading HTML File to S3" src="https://github.com/user-attachments/assets/568d3ac4-ba12-46f4-a8bb-28f2528b8f35" />
 
-### Screenshot 23 – Checking and Updating Object ACL
+### Screenshot 23 – Checking and Updating the S3 Object ACL
 
 Finally, we checked the permissions of the uploaded `s1.html` file.
 
@@ -268,7 +274,7 @@ aws s3api get-object-acl --bucket s3-demo-bucket-26-12 --key s1.html
 
 The output showed the READ permission granted to the AllUsers group.
 
-<img width="960" alt="day16_23" src="https://github.com/user-attachments/assets/eec77ed6-7afc-4ddf-8e7a-7b12faab6d28" />
+<img width="960" alt="Checking and Updating Object ACL" src="https://github.com/user-attachments/assets/eec77ed6-7afc-4ddf-8e7a-7b12faab6d28" />
 
 ## 4. KEY LEARNINGS
 
