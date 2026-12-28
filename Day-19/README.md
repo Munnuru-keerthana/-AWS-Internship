@@ -273,10 +273,8 @@ cat initialAdminPassword
 
 The password file is used during the initial Jenkins setup to unlock the Jenkins dashboard.
 
-**Security note:** Never share the actual administrator password publicly.
+<img width="1000" height="1095" alt="image" src="https://github.com/user-attachments/assets/8139da52-8d1b-46be-85f1-6a0e54b26004" />
 
-<!-- Replace this image URL with a redacted screenshot before publishing publicly. -->
-<!-- Screenshot 9: Replace with the redacted GitHub image URL. -->
 
 ### Screenshot 10 – Unlocking Jenkins
 
