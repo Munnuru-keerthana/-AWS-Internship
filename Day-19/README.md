@@ -354,12 +354,6 @@ We reviewed the Stage View to understand the progress and status of individual s
 
 <img width="1005" src="https://github.com/user-attachments/assets/f3a7b6f5-6ff0-43a2-a55d-c8a38c2e9131" alt="Jenkins Pipeline Stage View">
 
-### Screenshot 23 – Reviewing Pipeline Stage Results and Build Status
-
-Finally, we checked the pipeline stage results and build status to identify completed stages and any stages that required troubleshooting.
-
-<img width="1005" src="https://github.com/user-attachments/assets/84a8b818-99cd-446b-b00e-2e5fb7d86cdd" alt="Pipeline Stage Results">
-
 ---
 
 ## 4. KEY LEARNINGS
