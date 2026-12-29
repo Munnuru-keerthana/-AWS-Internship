@@ -76,14 +76,16 @@ Displays all containers, including stopped containers.
 
 ---
 
-### Screenshot 3: Configuring Jenkins Pipeline Parameters
+### Screenshot 3: Configuring Jenkins Pipeline Parameters and Environment Variables
 
-I configured parameters in the Jenkinsfile to make the pipeline flexible.
+I configured parameters and environment variables in the Jenkinsfile to make the pipeline flexible and reusable.
 
 Two string parameters were created:
 
 - **ImageName:** Specifies the Docker image name. Default value: `workshop_app`.
 - **ImageTag:** Specifies the Docker image version. Default value: `1.0`.
+
+The environment block is used to assign parameter values to environment variables. These variables can be accessed and reused in different pipeline stages, such as Docker image creation, deployment and push operations.
 
 **Code:**
 
@@ -91,6 +93,11 @@ Two string parameters were created:
 parameters {
     string(name: 'ImageName', defaultValue: 'workshop_app')
     string(name: 'ImageTag', defaultValue: '1.0')
+}
+
+environment {
+    ImageName = "${params.ImageName}"
+    ImageTag = "${params.ImageTag}"
 }
 ```
 
