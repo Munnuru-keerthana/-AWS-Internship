@@ -131,11 +131,6 @@ Opened the Jenkins Stage View to monitor the pipeline execution. Observed the st
 
 Accessed the Jenkins build directory and examined the build logs to understand the pipeline execution details and identify errors.
 
-```bash
-cd /var/lib/jenkins/jobs/Internship-pipeline/builds
-cat log
-```
-
 <img width="960" alt="day20_12" src="https://github.com/user-attachments/assets/7a529929-1622-44f8-98cb-be3c805b1b99" />
 
 ### 13. Installing Docker
