@@ -305,10 +305,41 @@ Opened the Jenkins pipeline configuration and updated the agent section in the p
 
 ![day22_42](https://github.com/user-attachments/assets/a6585862-4424-408f-9a05-38cfd58de50a)
 
-### 43. Launching the Jenkins Agent Again
-Returned to the `jenkins_slave1` agent page and selected the launch option again. Checked the agent connection status after updating the configuration.
+### 43. Updating Packages and Installing Java
 
-![day22_43](https://github.com/user-attachments/assets/d557eb93-45b1-4c64-9ef5-b6f817434fe8)
+Connected to the Jenkins slave node using Git Bash. Updated the Ubuntu package list using `sudo apt update` and started installing OpenJDK 21. Java is required to run the Jenkins agent process on the slave machine.
+
+<img width="940" height="281" alt="Java Installation" src="https://github.com/user-attachments/assets/953f7930-1d76-48f8-941d-3e09f6793d8a" />
+
+### 44. Verifying Java and Docker Services
+
+Verified the Java installation using `java --version`. Also checked the Docker service using `sudo systemctl status docker`. Confirmed that Java 21 was installed and Docker was active and running.
+
+<img width="940" height="787" alt="Java and Docker Verification" src="https://github.com/user-attachments/assets/e5b31de8-49d0-4701-a5d4-7fc9a06637c0" />
+
+### 45. Opening Jenkins Node Configuration
+
+Opened Manage Jenkins and selected the Nodes section. This section is used to manage Jenkins built-in nodes and additional agent nodes.
+
+<img width="940" height="464" alt="Jenkins Node Configuration" src="https://github.com/user-attachments/assets/93d9d9ce-7d36-4538-91b5-b748f7d8e673" />
+
+### 46. Checking Jenkins Agent Logs
+
+Opened the Log section of `jenkins_slave1` to monitor the SSH connection and agent startup process. Checked the connection details and authentication messages.
+
+<img width="940" height="526" alt="Jenkins Agent Logs" src="https://github.com/user-attachments/assets/b710d7d5-cadb-428b-a618-9a144cafbf75" />
+
+### 47. Verifying Successful Agent Connection
+
+Checked the Jenkins agent log and verified the message "Agent successfully connected and online". This confirmed that the Jenkins master successfully established communication with the slave node.
+
+<img width="940" height="523" alt="Agent Successfully Connected" src="https://github.com/user-attachments/assets/8eb013da-19be-44ca-a15f-47566e1995cf" />
+
+### 48. Verifying Successful Jenkins Pipeline Execution
+
+Opened the Jenkins Stage View and checked Build #16. All seven pipeline stages, including Tool Install, Git Checkout, Test, Build, Docker Image, Docker Deploy and Docker Push, completed successfully.
+
+<img width="940" height="454" alt="Successful Jenkins Pipeline Execution" src="https://github.com/user-attachments/assets/ee4517f9-9e94-4920-9793-8774597aa09e" />
 
 ## 4. Key Learnings
 
