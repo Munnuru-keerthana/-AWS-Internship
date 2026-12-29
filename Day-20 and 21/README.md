@@ -50,88 +50,74 @@ Webhook security ensures that communication between GitHub and Jenkins is protec
 
 ## 3. Practical Implementation
 
-### 1. Jenkins Dashboard and Project Setup
+## 3. Practical Implementation
 
-Opened the Jenkins dashboard and accessed the project workspace. The GitHub repository was used as the source code for the Jenkins pipeline.
+### 1. Opening the Jenkins Dashboard
+
+Opened the Jenkins server in the browser and reached the Jenkins login page. This was the starting point for accessing the Jenkins environment.
 
 ![Screenshot 1](https://github.com/user-attachments/assets/a051c234-621e-437d-b416-6cef3c6cebbd)
 
-### 2. Creating a Jenkinsfile
+### 2. Viewing the Jenkins Pipeline Dashboard
 
-Created a Jenkinsfile to define the automated pipeline. It contains the stages and steps required to build and deploy the application.
+After logging in, opened the `Internship-pipeline` job and viewed its Stage View. The pipeline displayed stages such as Git Checkout, Build, Test and Deploy.
 
 ![Screenshot 2](https://github.com/user-attachments/assets/0c7c573d-6701-4210-a5c8-913b5043245e)
 
-### 3. Jenkins Pipeline Configuration
+### 3. Connecting the GitHub Repository
 
-Configured the Jenkins pipeline by connecting it with the GitHub repository and selecting the required pipeline settings.
+Opened the GitHub repository `workshop_app` and checked the repository details. The repository was used as the source code for the Jenkins pipeline.
 
 ![Screenshot 3](https://github.com/user-attachments/assets/3a72ad76-b4d0-4130-9d45-2b9152c2fae2)
 
-### 4. Executing the Pipeline
+### 4. Creating the Jenkinsfile
 
-Started the Jenkins pipeline and observed the execution of different stages. The initial execution showed an issue in the Test stage.
+Created and edited the Jenkinsfile in Visual Studio Code. The file defined the pipeline stages, including Git Checkout, Test, Build and Docker Image.
 
 ![Screenshot 4](https://github.com/user-attachments/assets/ee0dfeec-747b-49e4-b6eb-5b07a4fdd6cc)
 
-### 5. Checking Console Output
+### 5. Configuring the Jenkins Pipeline
 
-Opened the Jenkins Console Output to examine the pipeline execution details and identify errors during the build process.
+Opened the Jenkins job configuration and added the pipeline script. Enabled the Groovy pipeline script configuration and saved the settings.
 
 ![Screenshot 5](https://github.com/user-attachments/assets/46647a6a-1199-4f03-b418-8caa2559265a)
 
-### 6. Installing and Checking Java and Maven
+### 6. Executing the Jenkins Pipeline
 
-Installed and checked the required Java and Maven environments to support the Jenkins build process.
-
-```bash
-sudo apt install maven
-java --version
-mvn -v
-git --version
-javac -version
-sudo apt install openjdk-25-jdk-headless
-```
+Started the Jenkins pipeline and observed the execution of its stages. The Stage View showed that the Test, Build and Docker Image stages failed during this execution.
 
 ![Screenshot 6](https://github.com/user-attachments/assets/9270638b-937e-4072-b64f-e8494b6cc137)
 
-### 7. Installing Docker
+### 7. Checking the Test Stage Logs
 
-Checked the Docker setup required for the pipeline's Docker stage. Docker installation and configuration were performed.
-
-```bash
-sudo apt install docker.io -y
-docker -v
-```
+Opened the Test stage logs to identify the reason for the failure. The log showed that the Maven command was not found in the Jenkins environment.
 
 ![Screenshot 7](https://github.com/user-attachments/assets/e5365ab8-3000-4158-a01a-fb1b78ee6aa9)
 
-### 8. Checking Linux User Information
+### 8. Checking Jenkins Console Output
 
-Checked Linux user information while troubleshooting the Docker and Jenkins environment.
-
-```bash
-getent passwd
-groups jenkins
-```
+Opened the Jenkins Console Output to examine the pipeline execution details. Reviewed the Git checkout process and other build information.
 
 ![Screenshot 8](https://github.com/user-attachments/assets/8fe10257-7e80-43bb-b490-84dc3ac4cf73)
 
-### 9. Verifying Java and Maven Setup
+### 9. Installing Maven
 
-Verified the installed Java and Maven versions to ensure that the required build tools were available.
+Installed Maven in the Linux environment to provide the required build tool for the Jenkins pipeline.
 
 ```bash
-java --version
-mvn -v
-git --version
+sudo apt install maven
 ```
 
 ![Screenshot 9](https://github.com/user-attachments/assets/e0d8e745-5dde-4d6e-bd11-ed436e2c7c15)
 
-### 10. Troubleshooting Docker Build
+### 10. Checking Java and Installing the Required JDK
 
-Observed an error during the Docker build stage because the Dockerfile was not found in the expected Jenkins workspace location.
+Checked the Java environment and attempted to install the required OpenJDK version to support the Jenkins build process.
+
+```bash
+java --version
+sudo apt install openjdk-25-jdk-headless
+```
 
 ![Screenshot 10](https://github.com/user-attachments/assets/ddcdbe07-47bb-486b-b6f9-d00cca39f84a)
 
@@ -148,7 +134,7 @@ cd /var/lib/jenkins/workspace/Internship-pipeline
 
 ### 12. Checking Jenkins Build Logs
 
-Accessed the Jenkins build directory and examined the log file to understand the build execution and errors.
+Accessed the Jenkins build directory and examined the build log to understand the pipeline execution details and identify errors.
 
 ```bash
 cd /var/lib/jenkins/jobs/Internship-pipeline/builds
@@ -157,85 +143,88 @@ cat log
 
 ![Screenshot 12](https://github.com/user-attachments/assets/7a529929-1622-44f8-98cb-be3c805b1b99)
 
-### 13. Docker Build Error Analysis
 
-Reviewed the Docker build error details and identified the issue related to the Dockerfile location.
+### 13. Reviewing Docker Build Error
+
+Reviewed the Docker build output in Jenkins and identified an error indicating that the Dockerfile was not found in the expected workspace location.
 
 ![Screenshot 13](https://github.com/user-attachments/assets/e8a3d583-7d70-4494-b789-3e463bb0e2e7)
 
-### 14. Inspecting Workspace and GitHub Repository
+### 14. Inspecting Jenkins Workspace and Repository Files
 
-Inspected the Jenkins workspace and GitHub repository to verify the project files and their locations.
+Inspected the Jenkins workspace and GitHub repository to check the project files and understand the application structure.
 
 ![Screenshot 14](https://github.com/user-attachments/assets/756d87a1-5be5-4a2a-8dfd-525f64833858)
 
 ### 15. Configuring GitHub Webhook
 
-Opened the GitHub repository webhook settings and configured the Jenkins Payload URL. Selected JSON as the content type and push events as the trigger.
+Opened the GitHub repository settings and started configuring a webhook to connect GitHub with the Jenkins server.
 
 ![Screenshot 15](https://github.com/user-attachments/assets/e9a78ad6-dcc0-4197-a9a0-cb8518addf02)
 
 ### 16. Saving the GitHub Webhook
 
-Saved the webhook configuration and verified that the webhook was added to the GitHub repository.
+Configured the webhook Payload URL, selected `application/json` as the content type and saved the webhook in the GitHub repository.
 
 ![Screenshot 16](https://github.com/user-attachments/assets/e2f711e7-bc16-45b5-812b-10619b1b4895)
 
 ### 17. Enabling GitHub Webhook Trigger in Jenkins
 
-Opened the Jenkins job configuration and enabled the GitHub hook trigger for GITScm polling.
+Opened the Jenkins job configuration and enabled the GitHub hook trigger for GITScm polling option. This allows Jenkins to check for repository changes when it receives webhook notifications.
 
 ![Screenshot 17](https://github.com/user-attachments/assets/4180f483-67cb-4d8e-a53e-0f908ef4b2be)
 
-### 18. Configuring Build Retention
+### 18. Checking Docker Images and Jenkins Directories
 
-Configured the Jenkins build retention option using Discard Old Builds to manage the number of stored build records.
+Listed the available Docker images and explored the Jenkins directories to understand the workspace and build environment.
+
+```bash
+sudo docker images
+cd /var/lib/jenkins
+ls
+```
 
 ![Screenshot 18](https://github.com/user-attachments/assets/af1cb0c1-f575-41ea-9be8-79cf899b1394)
 
-### 19. Updating the Docker Deployment Stage
+### 19. Reviewing GitHub Repository Settings
 
-Updated the Jenkins pipeline configuration to include the Docker Deploy stage and worked on the Docker image management process.
+Opened the GitHub repository settings and navigated to the Webhooks section as part of the Jenkins integration process.
 
 ![Screenshot 19](https://github.com/user-attachments/assets/0019393d-e5fb-48da-ac46-43d56e58c01d)
 
-### 20. Reviewing Jenkins Pipeline Stages
+### 20. Configuring GitHub Webhook
 
-Viewed the Jenkins Stage View to monitor the execution status of the pipeline stages.
+Entered the Jenkins Payload URL and selected JSON as the content type. Configured the webhook to receive repository events from GitHub.
 
 ![Screenshot 20](https://github.com/user-attachments/assets/e32f361d-ce06-4b4c-992e-a9a1da66c454)
 
-### 21. Checking Running Docker Containers
+### 21. Verifying GitHub Webhook Delivery
 
-Used the Docker process list to check the containers running in the environment.
-
-```bash
-sudo docker ps
-```
+Checked the GitHub Webhooks page and reviewed the configured webhook. Observed the successful delivery status, confirming communication between GitHub and Jenkins.
 
 ![Screenshot 21](https://github.com/user-attachments/assets/59c5b7e5-6d85-4893-989e-36e59aa91f2b)
 
-### 22. Configuring AWS Security Group
+### 22. Enabling GitHub Hook Trigger in Jenkins
 
-Opened the AWS Security Group inbound rules and configured the required application port to allow access to the deployed application.
+Opened the Jenkins job configuration and enabled the GitHub hook trigger for GITScm polling option to support automatic build triggering.
 
 ![Screenshot 22](https://github.com/user-attachments/assets/0a685d0b-26bb-4b8f-b7d7-d0f47bc116e7)
 
-### 23. Verifying GitHub Webhook Settings
+### 23. Configuring Jenkins Build Retention
 
-Revisited the GitHub webhook settings to verify the configured webhook and its event settings.
+Enabled the Discard Old Builds option in Jenkins and configured the maximum number of build records to keep as 3. This helps manage stored build history.
 
 ![Screenshot 23](https://github.com/user-attachments/assets/f11ed5ee-7a40-43b3-9b68-bc1acafdbcc6)
 
-### 24. Saving the Updated Jenkins Pipeline
+### 24. Updating the Jenkins Pipeline
 
-Reviewed and saved the updated Jenkins pipeline configuration containing the Docker Deploy stage.
+Updated the Jenkins pipeline script by adding a Docker Deploy stage. This stage is used to run the application using the Docker image created during the pipeline execution.
 
 ![Screenshot 24](https://github.com/user-attachments/assets/3b183641-f0cc-4e24-89dc-c234f9a94b7f)
 
 ### 25. Managing Docker Images
 
-Listed the available Docker images and removed the specified application image during the cleanup process.
+Listed the available Docker images and removed the application image named `workshop_app:v1`. Checked the image list again after removal.
 
 ```bash
 sudo docker images
@@ -245,15 +234,15 @@ sudo docker images
 
 ![Screenshot 25](https://github.com/user-attachments/assets/ddb1244c-8874-46d2-8ba0-88865025f5cf)
 
-### 26. Monitoring Pipeline Execution
+### 26. Monitoring Jenkins Pipeline Execution
 
-Checked the Jenkins Stage View to monitor the pipeline execution and the status of its different stages.
+Opened the Jenkins Stage View and monitored the execution status of Git Checkout, Test, Build, Docker Image and Docker Deploy stages.
 
 ![Screenshot 26](https://github.com/user-attachments/assets/11de4096-a426-434d-8f43-41532f1fc50e)
 
 ### 27. Checking Docker Container Status
 
-Checked the Docker container status to verify the running application container.
+Used the Docker process list to check the running application container and its port mapping.
 
 ```bash
 sudo docker ps
@@ -261,41 +250,42 @@ sudo docker ps
 
 ![Screenshot 27](https://github.com/user-attachments/assets/60d24f12-74ba-4dca-ba8b-f93dbc9c13f9)
 
-### 28. Saving AWS Security Group Rules
+### 28. Configuring AWS Security Group
 
-Saved the configured inbound rules in the AWS Security Group to enable the required application access.
+Opened the AWS EC2 Security Group inbound rules and configured the required application port to allow access to the deployed application.
 
 ![Screenshot 28](https://github.com/user-attachments/assets/4344de28-872a-4db8-aee3-3dbbdf8123f4)
 
-### 29. Checking Docker Image and Container Details
+### 29. Verifying the Deployed Application
 
-Reviewed the Docker image and container information as part of the deployment verification process.
+Opened the Course Registration Portal in the browser using the server's public IP address and application port. Checked the application interface and registration section.
 
 ![Screenshot 29](https://github.com/user-attachments/assets/afc82e53-8ae1-4723-b3f1-52d3bd2864be)
 
-### 30. Verifying the Deployed Application
+### 30. Reviewing Application Test Code
 
-Opened the Course Registration Portal in the browser to check the application interface.
+Opened the GitHub repository and reviewed the `WebLayerTests.java` file. Observed the test cases used to check application functionality and registration validation.
 
-![Screenshot 30](https://github.com/user-attachments/assets/843d3068-3a29-4161-8715-69a108216b77)
+![Screenshot 30](https://github.com/user-attachments/assets/0c4a48d6-0eed-44ec-86a4-0fd60d92235e)
 
 ### 31. Reviewing GitHub Source Code
 
 Opened the GitHub repository and reviewed the application source code used in the Jenkins pipeline.
 
-![Screenshot 31](https://github.com/user-attachments/assets/778ccca4-23ab-456b-8a4b-59f9bb414b8b)
+![Screenshot 31](https://github.com/user-attachments/assets/843d3068-3a29-4161-8715-69a108216b77)
 
-### 32. Observing Webhook-Triggered Build
+### 32. Observing a Webhook-Triggered Jenkins Build
 
-Observed a new Jenkins build triggered through the GitHub webhook. The build was shown in a pending state with a quiet-period message.
+Opened the Jenkins build history and observed a new build in the pending state. The build was waiting for the configured quiet period before execution.
 
-![Screenshot 32](https://github.com/user-attachments/assets/0bf13d4e-b440-4d4c-9333-e9f7bab98de3)
+![Screenshot 32](https://github.com/user-attachments/assets/778ccca4-23ab-456b-8a4b-59f9bb414b8b)
 
-### 33. Reviewing the Final Jenkins Stage View
+### 33. Reviewing Jenkins Pipeline Execution
 
-Finally, checked the Jenkins Stage View to review the pipeline execution after the webhook integration.
+Reviewed the Jenkins Stage View to observe the pipeline execution after configuring GitHub webhook integration. Checked the status of the different pipeline stages.
 
-![Screenshot 33](https://github.com/user-attachments/assets/0c4a48d6-0eed-44ec-86a4-0fd60d92235e)
+<img width="940" height="499" alt="image" src="https://github.com/user-attachments/assets/00909fd2-1ff4-48e7-a250-bfc426b26b85" />
+
 
 ## 4. Key Learnings
 
