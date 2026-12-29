@@ -50,7 +50,9 @@ ssh -i "k.pem" ubuntu@<EC2-PUBLIC-IP>
 
 After successful authentication, the Ubuntu terminal was opened.
 
-![Screenshot 1](https://github.com/user-attachments/assets/cfe62e11-2fe5-4750-a798-c793e6f65543)
+<a href="https://github.com/user-attachments/assets/cfe62e11-2fe5-4750-a798-c793e6f65543" target="_blank">
+  <img src="https://github.com/user-attachments/assets/cfe62e11-2fe5-4750-a798-c793e6f65543" width="940" alt="Screenshot 1">
+</a>
 
 ---
 
@@ -62,17 +64,15 @@ I used Docker commands to check the available Docker images and running containe
 
 ```bash
 docker images
-```
-
-Displays the available Docker images.
-
-```bash
 docker ps -a
 ```
 
-Displays all containers, including stopped containers.
+- `docker images` displays the available Docker images.
+- `docker ps -a` displays all containers, including stopped containers.
 
-![Screenshot 2](https://github.com/user-attachments/assets/c9c05666-d84b-43f9-86c5-8dfcff98c1d5)
+<a href="https://github.com/user-attachments/assets/c9c05666-d84b-43f9-86c5-8dfcff98c1d5" target="_blank">
+  <img src="https://github.com/user-attachments/assets/c9c05666-d84b-43f9-86c5-8dfcff98c1d5" width="940" alt="Screenshot 2">
+</a>
 
 ---
 
@@ -85,7 +85,7 @@ Two string parameters were created:
 - **ImageName:** Specifies the Docker image name. Default value: `workshop_app`.
 - **ImageTag:** Specifies the Docker image version. Default value: `1.0`.
 
-The environment block is used to assign parameter values to environment variables. These variables can be accessed and reused in different pipeline stages, such as Docker image creation, deployment and push operations.
+The environment block assigns parameter values to environment variables. These variables can be reused in different pipeline stages, such as Docker image creation, deployment and push operations.
 
 **Code:**
 
@@ -101,7 +101,9 @@ environment {
 }
 ```
 
-![Screenshot 3](https://github.com/user-attachments/assets/4264c394-958c-4a4a-b600-440c12dc853d)
+<a href="https://github.com/user-attachments/assets/4264c394-958c-4a4a-b600-440c12dc853d" target="_blank">
+  <img src="https://github.com/user-attachments/assets/4264c394-958c-4a4a-b600-440c12dc853d" width="940" alt="Screenshot 3">
+</a>
 
 ---
 
@@ -137,7 +139,9 @@ sh "docker tag ${ImageName}:${ImageTag} $Docker_User/${ImageName}:${ImageTag}"
 sh "docker push $Docker_User/${ImageName}:${ImageTag}"
 ```
 
-![Screenshot 4](https://github.com/user-attachments/assets/e2fdf747-13fe-46d6-b38f-9247325f7d62)
+<a href="https://github.com/user-attachments/assets/e2fdf747-13fe-46d6-b38f-9247325f7d62" target="_blank">
+  <img src="https://github.com/user-attachments/assets/e2fdf747-13fe-46d6-b38f-9247325f7d62" width="940" alt="Screenshot 4">
+</a>
 
 ---
 
@@ -169,7 +173,9 @@ post {
 }
 ```
 
-![Screenshot 5](https://github.com/user-attachments/assets/612e905c-ac55-403a-b26e-bf1389d56f37)
+<a href="https://github.com/user-attachments/assets/612e905c-ac55-403a-b26e-bf1389d56f37" target="_blank">
+  <img src="https://github.com/user-attachments/assets/612e905c-ac55-403a-b26e-bf1389d56f37" width="940" alt="Screenshot 5">
+</a>
 
 ---
 
@@ -179,7 +185,9 @@ I opened the Jenkins pipeline configuration page and updated the Jenkinsfile.
 
 After completing the configuration, I clicked the **Save** button to save the pipeline changes.
 
-![Screenshot 6](https://github.com/user-attachments/assets/262386e9-fa08-4df9-9456-cc7c56ec84d4)
+<a href="https://github.com/user-attachments/assets/262386e9-fa08-4df9-9456-cc7c56ec84d4" target="_blank">
+  <img src="https://github.com/user-attachments/assets/262386e9-fa08-4df9-9456-cc7c56ec84d4" width="940" alt="Screenshot 6">
+</a>
 
 ---
 
@@ -189,7 +197,9 @@ I opened the Manage Jenkins section to manage Jenkins system settings and agent 
 
 The Nodes option was selected to manage the Jenkins master and slave nodes.
 
-![Screenshot 7](https://github.com/user-attachments/assets/262a8ef0-c534-4226-96ff-61beb52f8099)
+<a href="https://github.com/user-attachments/assets/262a8ef0-c534-4226-96ff-61beb52f8099" target="_blank">
+  <img src="https://github.com/user-attachments/assets/262a8ef0-c534-4226-96ff-61beb52f8099" width="940" alt="Screenshot 7">
+</a>
 
 ---
 
@@ -199,7 +209,9 @@ I opened the Nodes section to check the available Jenkins nodes.
 
 The slave node was selected to verify its connection status and availability for pipeline execution.
 
-![Screenshot 8](https://github.com/user-attachments/assets/626f1df8-cab1-4c76-b271-f691b215495f)
+<a href="https://github.com/user-attachments/assets/626f1df8-cab1-4c76-b271-f691b215495f" target="_blank">
+  <img src="https://github.com/user-attachments/assets/626f1df8-cab1-4c76-b271-f691b215495f" width="940" alt="Screenshot 8">
+</a>
 
 ---
 
@@ -209,7 +221,9 @@ I opened the log section of the Jenkins slave node.
 
 The logs help identify connection details, authentication information and agent startup messages.
 
-![Screenshot 9](https://github.com/user-attachments/assets/00851cd7-3060-4b85-a2be-2c7ab0454f80)
+<a href="https://github.com/user-attachments/assets/00851cd7-3060-4b85-a2be-2c7ab0454f80" target="_blank">
+  <img src="https://github.com/user-attachments/assets/00851cd7-3060-4b85-a2be-2c7ab0454f80" width="940" alt="Screenshot 9">
+</a>
 
 ---
 
@@ -225,7 +239,9 @@ Agent successfully connected and online
 
 This confirmed that the Jenkins master successfully established a connection with the slave agent.
 
-![Screenshot 10](https://github.com/user-attachments/assets/3d1ad9c8-3ab6-465a-b487-e67efea312b4)
+<a href="https://github.com/user-attachments/assets/3d1ad9c8-3ab6-465a-b487-e67efea312b4" target="_blank">
+  <img src="https://github.com/user-attachments/assets/3d1ad9c8-3ab6-465a-b487-e67efea312b4" width="940" alt="Screenshot 10">
+</a>
 
 ---
 
@@ -235,7 +251,9 @@ I opened the Jenkins pipeline dashboard and selected **Build with Parameters**.
 
 This option allows users to provide input values before starting a pipeline execution.
 
-![Screenshot 11](https://github.com/user-attachments/assets/37c2341a-c90c-4d0a-992f-fd6afdeb92d0)
+<a href="https://github.com/user-attachments/assets/37c2341a-c90c-4d0a-992f-fd6afdeb92d0" target="_blank">
+  <img src="https://github.com/user-attachments/assets/37c2341a-c90c-4d0a-992f-fd6afdeb92d0" width="940" alt="Screenshot 11">
+</a>
 
 ---
 
@@ -248,7 +266,9 @@ I entered the required parameter values before starting the pipeline.
 
 After entering the values, I clicked the Build button to execute the pipeline.
 
-![Screenshot 12](https://github.com/user-attachments/assets/45ae4963-9a04-4799-9513-8c22823915dc)
+<a href="https://github.com/user-attachments/assets/45ae4963-9a04-4799-9513-8c22823915dc" target="_blank">
+  <img src="https://github.com/user-attachments/assets/45ae4963-9a04-4799-9513-8c22823915dc" width="940" alt="Screenshot 12">
+</a>
 
 ---
 
@@ -268,7 +288,9 @@ The Stage View displays the execution status of different pipeline stages, such 
 
 It helps identify successful and failed stages.
 
-![Screenshot 13](https://github.com/user-attachments/assets/2aa7e229-3944-47ef-98f0-1d9ec06540a2)
+<a href="https://github.com/user-attachments/assets/2aa7e229-3944-47ef-98f0-1d9ec06540a2" target="_blank">
+  <img src="https://github.com/user-attachments/assets/2aa7e229-3944-47ef-98f0-1d9ec06540a2" width="940" alt="Screenshot 13">
+</a>
 
 ---
 
@@ -280,7 +302,9 @@ The console output displays the commands executed, stage results, success messag
 
 It helps in identifying and troubleshooting pipeline failures.
 
-![Screenshot 14](https://github.com/user-attachments/assets/acd322a1-e832-412e-9cea-e10a856b93a0)
+<a href="https://github.com/user-attachments/assets/acd322a1-e832-412e-9cea-e10a856b93a0" target="_blank">
+  <img src="https://github.com/user-attachments/assets/acd322a1-e832-412e-9cea-e10a856b93a0" width="940" alt="Screenshot 14">
+</a>
 
 ---
 
@@ -292,7 +316,9 @@ I verified the Docker image repositories created for the application.
 
 Docker Hub is used to store and share Docker images.
 
-![Screenshot 15](https://github.com/user-attachments/assets/be84d756-c6b6-4dc9-bebd-c8aee23f3730)
+<a href="https://github.com/user-attachments/assets/be84d756-c6b6-4dc9-bebd-c8aee23f3730" target="_blank">
+  <img src="https://github.com/user-attachments/assets/be84d756-c6b6-4dc9-bebd-c8aee23f3730" width="940" alt="Screenshot 15">
+</a>
 
 ---
 
@@ -311,9 +337,10 @@ A registration section was also displayed.
 
 This confirmed that the application interface was accessible after deployment.
 
-![Screenshot 16](https://github.com/user-attachments/assets/cdb9bc06-e7c2-409d-aad0-f3f9bc30101f)
+<a href="https://github.com/user-attachments/assets/cdb9bc06-e7c2-409d-aad0-f3f9bc30101f" target="_blank">
+  <img src="https://github.com/user-attachments/assets/cdb9bc06-e7c2-409d-aad0-f3f9bc30101f" width="940" alt="Screenshot 16">
+</a>
 
----
 
 ## 4. Important Commands Used
 
