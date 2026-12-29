@@ -353,9 +353,8 @@ This confirmed that the application interface was accessible after deployment.
 | `docker build -t image:tag .` | Build a Docker image |
 | `docker rm -f workshop_app` | Remove an existing container |
 | `docker run -d --name workshop_app -p 8081:8081 image:tag` | Run a container in detached mode |
-| `docker login` | Log in to Docker Hub |
-| `docker tag image:tag username/image:tag` | Tag an image for Docker Hub |
-| `docker push username/image:tag` | Push an image to Docker Hub |
+
+
 
 ## 5. Key Learnings
 
