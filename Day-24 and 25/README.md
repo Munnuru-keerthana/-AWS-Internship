@@ -186,7 +186,7 @@ I opened the Jenkins pipeline configuration page and updated the Jenkinsfile.
 After completing the configuration, I clicked the **Save** button to save the pipeline changes.
 
 <a href="https://github.com/user-attachments/assets/262386e9-fa08-4df9-9456-cc7c56ec84d4" target="_blank">
-  <img src="https://github.com/user-attachments/assets/262386e9-fa08-4df9-9456-cc7c56ec84d4" width="940" alt="Screenshot 6">
+  <img width="940" height="521" alt="image" src="https://github.com/user-attachments/assets/c3537b76-fd0b-49e0-b812-15eb04675b49" />
 </a>
 
 ---
