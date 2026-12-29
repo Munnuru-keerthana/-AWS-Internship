@@ -1,3 +1,5 @@
+INTERNSHIP DAILY REPORT
+
 # Day 16 & Day 17 – AWS IAM User Management, AWS CLI and Amazon S3 Permissions
 
 **Student ID:** STU-00043
