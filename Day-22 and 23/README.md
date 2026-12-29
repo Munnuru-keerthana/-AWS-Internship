@@ -2,7 +2,7 @@
 
 ## Day 22 & Day 23 – Jenkins Master-Slave Architecture, Agent Configuration and Docker Integration
 
-**Student ID:** STU-00043  
+**Student ID:** STU-00043
 
 ## 1. Objective
 
@@ -11,43 +11,54 @@ To understand Jenkins Master-Slave architecture and learn how to configure and c
 ## 2. Topics Covered
 
 ### 1. Jenkins Master-Slave Architecture
-Learned how Jenkins works using a master and slave architecture. The master manages jobs, while slave nodes execute the assigned build tasks.
 
-<img width="1280" height="720" alt="slave architecture" src="https://github.com/user-attachments/assets/a8070eac-96cb-43c0-a3e0-06ba3d9c535c" />
+Learned how Jenkins works using Master-Slave architecture. The master node controls and manages the entire build process. Slave nodes perform the tasks assigned by the master. This architecture helps distribute workloads between multiple machines. It also improves the efficiency of CI/CD pipeline execution.
 
+<img width="500" alt="Jenkins Master-Slave Architecture" src="https://github.com/user-attachments/assets/a8070eac-96cb-43c0-a3e0-06ba3d9c535c" />
 
 ### 2. Jenkins Nodes and Agents
-Understood the concept of Jenkins nodes and agents. Agents help distribute build tasks and reduce the workload on the master node.
+
+Learned about Jenkins nodes and agents and their importance in distributed builds. A node is a machine where Jenkins performs tasks. An agent is a program that runs on a node and executes the assigned jobs. Agents help distribute workloads instead of running every task on the master. This makes pipeline execution more flexible and efficient.
 
 ### 3. Built-in Node
-Learned about the built-in node in Jenkins. It is the default node available in Jenkins and can execute pipeline tasks.
+
+Learned about the built-in node, which is available by default in Jenkins. It is the machine where the Jenkins controller runs. It can also execute build jobs and pipeline tasks. Understood that additional agent nodes can be created to share the workload. This helps manage build execution across different machines.
 
 ### 4. Slave Node Configuration
-Learned how to create and configure a new slave node in Jenkins. Understood the importance of remote root directory, labels and executors.
+
+Learned how to create a new slave node in Jenkins using the Manage Jenkins section. Understood how to provide a node name and select the Permanent Agent option. Also learned about remote root directory, number of executors and labels. These settings help Jenkins identify and manage the agent. The configured agent can execute pipeline tasks assigned by the master.
 
 ### 5. SSH Connection
-Understood how Jenkins connects to slave nodes using SSH. Learned about SSH usernames and private keys for secure connections.
+
+Learned how Jenkins connects to remote EC2 instances using SSH. Understood the role of SSH usernames and private keys in secure authentication. Practised connecting to an EC2 instance using Git Bash. Also learned how Jenkins uses SSH credentials to launch an agent. This connection allows the master to communicate with the slave node.
 
 ### 6. Jenkins Tools Configuration
-Learned how to configure tools such as JDK in Jenkins. These tools are required for building and executing projects.
+
+Learned how to configure tools required for pipeline execution in Jenkins. Explored the Tools section under Manage Jenkins. Understood how to configure JDK and Maven installations. These tools are required to compile, test and build Java applications. Proper tool configuration helps Jenkins execute pipeline stages correctly.
 
 ### 7. Build Parameters
-Understood how build parameters are used to provide input values during pipeline execution. They help make pipelines flexible and reusable.
+
+Learned about build parameters and their purpose in Jenkins pipelines. Parameters allow users to provide input values before starting a build. They can be used to select branches, environments or other build options. This makes pipeline execution more flexible. Parameters also help reuse the same pipeline for different requirements.
 
 ### 8. Environment Variables
-Learned about environment variables and how they store values that can be accessed during pipeline execution.
+
+Learned about environment variables and their use in Jenkins pipelines. They store values that can be accessed during pipeline execution. These variables help manage configuration details and application settings. They can also be used to pass information between pipeline steps. Environment variables make pipeline scripts easier to manage.
 
 ### 9. Jenkins Credentials
-Learned how to store usernames, passwords and private keys securely in Jenkins. These credentials help Jenkins connect with external services.
+
+Learned how Jenkins stores sensitive information securely using the Credentials section. Explored different credential types, including username and password and SSH private key. Understood how credentials are used to connect with external services. Practised adding Docker Hub login details in Jenkins. These credentials help avoid writing passwords directly inside pipeline scripts.
 
 ### 10. Docker Integration
-Understood how Docker is integrated with Jenkins. Learned about Docker installation, Docker Hub repositories and pushing application images.
+
+Learned how Docker is integrated with Jenkins for application deployment. Understood how Docker images are created using a Dockerfile. Explored Docker Hub repositories for storing application images. Also learned how Jenkins can log in to Docker Hub and push images using stored credentials. This integration helps automate application packaging and deployment.
 
 ### 11. Jenkins Plugins
-Learned how to search for and install Jenkins plugins. Plugins provide additional features and support different tools.
+
+Learned about Jenkins plugins and their importance in extending Jenkins functionality. Explored the Plugin Manager under Manage Jenkins. Understood how to search for required plugins in the Available Plugins section. Practised selecting and installing a plugin. Plugins provide additional support for tools and technologies used in CI/CD pipelines.
 
 ### 12. Pipeline Agent Configuration
-Learned how to configure the agent section in a Jenkins pipeline. This helps specify which node should execute the pipeline tasks.
+
+Learned how to configure the agent section in a Jenkins pipeline script. Understood how labels are used to select a particular Jenkins agent. Practised assigning pipeline tasks to the slave node using its label. Also learned how to update and save pipeline configurations. This allows Jenkins to execute pipeline stages on the selected agent instead of the built-in node.
 
 ## 3. Practical Implementation
 
