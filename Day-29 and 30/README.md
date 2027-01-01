@@ -62,7 +62,7 @@ Opened the API key confirmation page and entered the registered email address an
 
 Completed the API key validation process on the NVD website. The API key was generated successfully and prepared for use with OWASP Dependency-Check.
 
-<img width="940" src="https://github.com/user-attachments/assets/2a0b2642-18d5-4ec3-8ef4-25438658669e" alt="Screenshot 3">
+<img width="700" src="https://github.com/user-attachments/assets/2a0b2642-18d5-4ec3-8ef4-25438658669e" alt="Screenshot 3">
 
 ### Screenshot 4 – Configuring NVD API Key on EC2
 
